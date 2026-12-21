@@ -5,6 +5,8 @@ Build and grow a coral reef: place corals and rocks, collect polyps, and watch f
 - **Unity:** 6000.7.1f1 (Built-in Render Pipeline)
 - **Build scenes:** `Menu`, `MainGame`, `Store` (in `Assets/_Project/Scenes`)
 
+Working on the project (people or coding agents)? See **[AGENTS.md](AGENTS.md)** for how to add models, corals, rocks, fish and menu buttons, and the rules that keep saves working.
+
 ## Project layout
 
 ```
@@ -22,8 +24,8 @@ Assets/
     Audio/  Fonts/
   ThirdParty/               Store packs, kept as close to stock as possible
     iTween/                 → ThirdParty.iTween.dll
-    StandardAssets/         Image effects → ThirdParty.ImageEffects.dll; the rest compiles into Assembly-CSharp
-    RocksAndBoulders2/  SkyFXPack/
+    StandardAssets/         Image effects → ThirdParty.ImageEffects.dll
+    RocksAndBoulders2/  SkyFXPack/   Their scripts compile into Assembly-CSharp
 ```
 
 ## Conventions
@@ -48,7 +50,7 @@ The project includes `com.unity.pipeline`, so the [Unity CLI](https://unity.com)
 ```bash
 unity status                                                        # is the Editor connected and ready?
 unity recompile                                                     # compile and list errors/warnings
-unity command test run --mode editor --filter ReefBuilder.Tests --filter-type Assembly
+unity command test run --mode editor --filter ReefBuilder.Tests.EditMode --filter-type Assembly
 unity command script eval 'return ReefBuilder.MissingReferenceScan.Run();'   # broken references report
 ```
 
