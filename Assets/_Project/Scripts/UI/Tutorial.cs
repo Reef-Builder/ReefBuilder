@@ -19,8 +19,8 @@ namespace ReefBuilder
     	// Use this for initialization
     	void Start () {
 
-            target = GameObject.FindObjectOfType<MouseOrbit>().target;
-            gameScript = GameObject.FindObjectOfType<GameManager>();
+            target = Object.FindAnyObjectByType<MouseOrbit>().target;
+            gameScript = Object.FindAnyObjectByType<GameManager>();
 
             //Start off by disabling all children.
             DisableAllPrompts();
@@ -34,7 +34,7 @@ namespace ReefBuilder
     	// Update is called once per frame
     	void Update () {
 
-            Coral[] corals = GameObject.FindObjectsOfType<Coral>();
+            Coral[] corals = Object.FindObjectsByType<Coral>();
             if (newIndex == 1 && corals.Length != 0) {
                 achievedTime = Time.time;
                 newIndex++;
@@ -48,7 +48,7 @@ namespace ReefBuilder
                     newIndex++;
                 }
             } else if(index == 4 && newIndex == 4) {
-                MouseOrbit orbit = GameObject.FindObjectOfType<MouseOrbit>();
+                MouseOrbit orbit = Object.FindAnyObjectByType<MouseOrbit>();
                 if(orbit.target != target){
                     achievedTime = Time.time-1.5f;
                     newIndex++;

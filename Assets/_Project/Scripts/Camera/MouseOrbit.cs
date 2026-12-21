@@ -13,7 +13,6 @@ namespace ReefBuilder
 
         private bool fullControl = false;
         private Vector3 fullControlViewAngle = new Vector3(90, -45, 0);
-        private float fullControlDistance = 10;
         private Transform fullControlTarget;
 
         public float distance = 15.0f;
@@ -41,7 +40,6 @@ namespace ReefBuilder
         private float distToNewTarget;
 
         private float flySpeed = 10;
-        private float lookSpeed = 5;
 
         //locks the camera, e.g if we're placing a coral.
         private bool locked;

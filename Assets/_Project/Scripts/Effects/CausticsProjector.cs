@@ -9,7 +9,7 @@ namespace ReefBuilder
         public int FramesPerSecond = 30;
         public Texture[] causticsTextures = null;
 
-        private new Renderer renderer;
+        private Renderer renderer;
 
         void Start()
         {

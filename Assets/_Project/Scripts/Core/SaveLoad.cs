@@ -5,6 +5,9 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
+// Saves use BinaryFormatter by design; replacing the format is tracked as tech debt in README.md.
+#pragma warning disable UAC0023
+
 namespace ReefBuilder
 {
     public static class SaveLoad

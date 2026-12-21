@@ -24,10 +24,6 @@ namespace ReefBuilder
         private int maxObjects = 5;
         private List<Transform> polyps;
 
-        private long timeOfLastTouch = 0;
-        private long bonusTickCount = 36000000000;
-        private int bonusCount = 0;
-        private int bonusMaxCount = 10;
 
     	// Use this for initialization
     	void Start () {
@@ -50,7 +46,7 @@ namespace ReefBuilder
            //     timeOfLastTouch = System.DateTime.UtcNow.Ticks;
            // }
 
-            int totalPolyps = GameObject.FindObjectsOfType<Polyp>().Length;
+            int totalPolyps = Object.FindObjectsByType<Polyp>().Length;
 
             float rand = Random.Range(0, 10000);
             bool liftLimit = false;

@@ -9,7 +9,6 @@ namespace ReefBuilder
         private float speed = 2.0f;
 
         private float maxSideTilt = 45f;
-        private float maxUpTilt = 30f;
         private float tiltSpeed = 20.0f;
 
         private float xRot;
