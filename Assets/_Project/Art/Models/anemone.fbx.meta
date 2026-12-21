@@ -1,0 +1,2046 @@
+fileFormatVersion: 2
+guid: d28ca51cd1d7c4adfb130e89204dc87b
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: //RootNode
+  - first:
+      1: 100002
+    second: Base
+  - first:
+      1: 100004
+    second: Centre
+  - first:
+      1: 100006
+    second: Clownfish_Home
+  - first:
+      1: 100008
+    second: group
+  - first:
+      1: 100010
+    second: group32
+  - first:
+      1: 100012
+    second: group33
+  - first:
+      1: 100014
+    second: group34
+  - first:
+      1: 100016
+    second: group35
+  - first:
+      1: 100018
+    second: group36
+  - first:
+      1: 100020
+    second: group37
+  - first:
+      1: 100022
+    second: group38
+  - first:
+      1: 100024
+    second: group39
+  - first:
+      1: 100026
+    second: group40
+  - first:
+      1: 100028
+    second: group41
+  - first:
+      1: 100030
+    second: group42
+  - first:
+      1: 100032
+    second: group43
+  - first:
+      1: 100034
+    second: group44
+  - first:
+      1: 100036
+    second: group45
+  - first:
+      1: 100038
+    second: group46
+  - first:
+      1: 100040
+    second: group47
+  - first:
+      1: 100042
+    second: group48
+  - first:
+      1: 100044
+    second: group49
+  - first:
+      1: 100046
+    second: group50
+  - first:
+      1: 100048
+    second: pasted__pCylinder1
+  - first:
+      1: 100050
+    second: pasted__pCylinder1 1
+  - first:
+      1: 100052
+    second: pasted__pCylinder1 10
+  - first:
+      1: 100054
+    second: pasted__pCylinder1 11
+  - first:
+      1: 100056
+    second: pasted__pCylinder1 12
+  - first:
+      1: 100058
+    second: pasted__pCylinder1 13
+  - first:
+      1: 100060
+    second: pasted__pCylinder1 14
+  - first:
+      1: 100062
+    second: pasted__pCylinder1 15
+  - first:
+      1: 100064
+    second: pasted__pCylinder1 16
+  - first:
+      1: 100066
+    second: pasted__pCylinder1 17
+  - first:
+      1: 100068
+    second: pasted__pCylinder1 18
+  - first:
+      1: 100070
+    second: pasted__pCylinder1 19
+  - first:
+      1: 100072
+    second: pasted__pCylinder1 2
+  - first:
+      1: 100074
+    second: pasted__pCylinder1 3
+  - first:
+      1: 100076
+    second: pasted__pCylinder1 4
+  - first:
+      1: 100078
+    second: pasted__pCylinder1 5
+  - first:
+      1: 100080
+    second: pasted__pCylinder1 6
+  - first:
+      1: 100082
+    second: pasted__pCylinder1 7
+  - first:
+      1: 100084
+    second: pasted__pCylinder1 8
+  - first:
+      1: 100086
+    second: pasted__pCylinder1 9
+  - first:
+      1: 100088
+    second: plant:group11
+  - first:
+      1: 100090
+    second: plant:group12
+  - first:
+      1: 100092
+    second: plant:group13
+  - first:
+      1: 100094
+    second: plant:group14
+  - first:
+      1: 100096
+    second: plant:group15
+  - first:
+      1: 100098
+    second: plant:group16
+  - first:
+      1: 100100
+    second: plant:group17
+  - first:
+      1: 100102
+    second: plant:group18
+  - first:
+      1: 100104
+    second: plant:group19
+  - first:
+      1: 100106
+    second: plant:group20
+  - first:
+      1: 100108
+    second: plant:group21
+  - first:
+      1: 100110
+    second: plant:group22
+  - first:
+      1: 100112
+    second: plant:group23
+  - first:
+      1: 100114
+    second: plant:group24
+  - first:
+      1: 100116
+    second: plant:group25
+  - first:
+      1: 100118
+    second: plant:group26
+  - first:
+      1: 100120
+    second: plant:pasted__group10
+  - first:
+      1: 100122
+    second: plant:pasted__group10 1
+  - first:
+      1: 100124
+    second: plant:pasted__group10 2
+  - first:
+      1: 100126
+    second: plant:pasted__group11
+  - first:
+      1: 100128
+    second: plant:pasted__group11 1
+  - first:
+      1: 100130
+    second: plant:pasted__group11 2
+  - first:
+      1: 100132
+    second: plant:pasted__group12
+  - first:
+      1: 100134
+    second: plant:pasted__group12 1
+  - first:
+      1: 100136
+    second: plant:pasted__group12 2
+  - first:
+      1: 100138
+    second: plant:pasted__group13
+  - first:
+      1: 100140
+    second: plant:pasted__group13 1
+  - first:
+      1: 100142
+    second: plant:pasted__group13 2
+  - first:
+      1: 100144
+    second: plant:pasted__group14
+  - first:
+      1: 100146
+    second: plant:pasted__group14 1
+  - first:
+      1: 100148
+    second: plant:pasted__group14 2
+  - first:
+      1: 100150
+    second: plant:pasted__group15
+  - first:
+      1: 100152
+    second: plant:pasted__group15 1
+  - first:
+      1: 100154
+    second: plant:pasted__group16
+  - first:
+      1: 100156
+    second: plant:pasted__group16 1
+  - first:
+      1: 100158
+    second: plant:pasted__group17
+  - first:
+      1: 100160
+    second: plant:pasted__group17 1
+  - first:
+      1: 100162
+    second: plant:pasted__group18
+  - first:
+      1: 100164
+    second: plant:pasted__group19
+  - first:
+      1: 100166
+    second: plant:pasted__group19 1
+  - first:
+      1: 100168
+    second: plant:pasted__group20
+  - first:
+      1: 100170
+    second: plant:pasted__group20 1
+  - first:
+      1: 100172
+    second: plant:pasted__group21
+  - first:
+      1: 100174
+    second: plant:pasted__group21 1
+  - first:
+      1: 100176
+    second: plant:pasted__group22
+  - first:
+      1: 100178
+    second: plant:pasted__group23
+  - first:
+      1: 100180
+    second: plant:pasted__group23 1
+  - first:
+      1: 100182
+    second: plant:pasted__group23 2
+  - first:
+      1: 100184
+    second: plant:pasted__group4
+  - first:
+      1: 100186
+    second: plant:pasted__group4 1
+  - first:
+      1: 100188
+    second: plant:pasted__group4 10
+  - first:
+      1: 100190
+    second: plant:pasted__group4 2
+  - first:
+      1: 100192
+    second: plant:pasted__group4 3
+  - first:
+      1: 100194
+    second: plant:pasted__group4 4
+  - first:
+      1: 100196
+    second: plant:pasted__group4 5
+  - first:
+      1: 100198
+    second: plant:pasted__group4 6
+  - first:
+      1: 100200
+    second: plant:pasted__group4 7
+  - first:
+      1: 100202
+    second: plant:pasted__group4 8
+  - first:
+      1: 100204
+    second: plant:pasted__group4 9
+  - first:
+      1: 100206
+    second: plant:pasted__group5
+  - first:
+      1: 100208
+    second: plant:pasted__pasted__group10
+  - first:
+      1: 100210
+    second: plant:pasted__pasted__group10 1
+  - first:
+      1: 100212
+    second: plant:pasted__pasted__group10 2
+  - first:
+      1: 100214
+    second: plant:pasted__pasted__group11
+  - first:
+      1: 100216
+    second: plant:pasted__pasted__group11 1
+  - first:
+      1: 100218
+    second: plant:pasted__pasted__group11 2
+  - first:
+      1: 100220
+    second: plant:pasted__pasted__group12
+  - first:
+      1: 100222
+    second: plant:pasted__pasted__group12 1
+  - first:
+      1: 100224
+    second: plant:pasted__pasted__group12 2
+  - first:
+      1: 100226
+    second: plant:pasted__pasted__group13
+  - first:
+      1: 100228
+    second: plant:pasted__pasted__group13 1
+  - first:
+      1: 100230
+    second: plant:pasted__pasted__group13 2
+  - first:
+      1: 100232
+    second: plant:pasted__pasted__group14
+  - first:
+      1: 100234
+    second: plant:pasted__pasted__group14 1
+  - first:
+      1: 100236
+    second: plant:pasted__pasted__group14 2
+  - first:
+      1: 100238
+    second: plant:pasted__pasted__group15
+  - first:
+      1: 100240
+    second: plant:pasted__pasted__group16
+  - first:
+      1: 100242
+    second: plant:pasted__pasted__group16 1
+  - first:
+      1: 100244
+    second: plant:pasted__pasted__group17
+  - first:
+      1: 100246
+    second: plant:pasted__pasted__group17 1
+  - first:
+      1: 100248
+    second: plant:pasted__pasted__group17 2
+  - first:
+      1: 100250
+    second: plant:pasted__pasted__group18
+  - first:
+      1: 100252
+    second: plant:pasted__pasted__group19
+  - first:
+      1: 100254
+    second: plant:pasted__pasted__group20
+  - first:
+      1: 100256
+    second: plant:pasted__pasted__group20 1
+  - first:
+      1: 100258
+    second: plant:pasted__pasted__group21
+  - first:
+      1: 100260
+    second: plant:pasted__pasted__group22
+  - first:
+      1: 100262
+    second: plant:pasted__pasted__group22 1
+  - first:
+      1: 100264
+    second: plant:pasted__pasted__group22 2
+  - first:
+      1: 100266
+    second: plant:pasted__pasted__group3
+  - first:
+      1: 100268
+    second: plant:pasted__pasted__group3 1
+  - first:
+      1: 100270
+    second: plant:pasted__pasted__group3 10
+  - first:
+      1: 100272
+    second: plant:pasted__pasted__group3 11
+  - first:
+      1: 100274
+    second: plant:pasted__pasted__group3 2
+  - first:
+      1: 100276
+    second: plant:pasted__pasted__group3 3
+  - first:
+      1: 100278
+    second: plant:pasted__pasted__group3 4
+  - first:
+      1: 100280
+    second: plant:pasted__pasted__group3 5
+  - first:
+      1: 100282
+    second: plant:pasted__pasted__group3 6
+  - first:
+      1: 100284
+    second: plant:pasted__pasted__group3 7
+  - first:
+      1: 100286
+    second: plant:pasted__pasted__group3 8
+  - first:
+      1: 100288
+    second: plant:pasted__pasted__group3 9
+  - first:
+      1: 100290
+    second: plant:pasted__pasted__group4
+  - first:
+      1: 100292
+    second: plant:pasted__pasted__group4 1
+  - first:
+      1: 100294
+    second: plant:pasted__pasted__group4 10
+  - first:
+      1: 100296
+    second: plant:pasted__pasted__group4 11
+  - first:
+      1: 100298
+    second: plant:pasted__pasted__group4 12
+  - first:
+      1: 100300
+    second: plant:pasted__pasted__group4 13
+  - first:
+      1: 100302
+    second: plant:pasted__pasted__group4 14
+  - first:
+      1: 100304
+    second: plant:pasted__pasted__group4 15
+  - first:
+      1: 100306
+    second: plant:pasted__pasted__group4 16
+  - first:
+      1: 100308
+    second: plant:pasted__pasted__group4 17
+  - first:
+      1: 100310
+    second: plant:pasted__pasted__group4 18
+  - first:
+      1: 100312
+    second: plant:pasted__pasted__group4 19
+  - first:
+      1: 100314
+    second: plant:pasted__pasted__group4 2
+  - first:
+      1: 100316
+    second: plant:pasted__pasted__group4 20
+  - first:
+      1: 100318
+    second: plant:pasted__pasted__group4 21
+  - first:
+      1: 100320
+    second: plant:pasted__pasted__group4 22
+  - first:
+      1: 100322
+    second: plant:pasted__pasted__group4 23
+  - first:
+      1: 100324
+    second: plant:pasted__pasted__group4 24
+  - first:
+      1: 100326
+    second: plant:pasted__pasted__group4 3
+  - first:
+      1: 100328
+    second: plant:pasted__pasted__group4 4
+  - first:
+      1: 100330
+    second: plant:pasted__pasted__group4 5
+  - first:
+      1: 100332
+    second: plant:pasted__pasted__group4 6
+  - first:
+      1: 100334
+    second: plant:pasted__pasted__group4 7
+  - first:
+      1: 100336
+    second: plant:pasted__pasted__group4 8
+  - first:
+      1: 100338
+    second: plant:pasted__pasted__group4 9
+  - first:
+      1: 100340
+    second: plant:pasted__pasted__pasted__group10
+  - first:
+      1: 100342
+    second: plant:pasted__pasted__pasted__group11
+  - first:
+      1: 100344
+    second: plant:pasted__pasted__pasted__group12
+  - first:
+      1: 100346
+    second: plant:pasted__pasted__pasted__group13
+  - first:
+      1: 100348
+    second: plant:pasted__pasted__pasted__group14
+  - first:
+      1: 100350
+    second: plant:pasted__pasted__pasted__group14 1
+  - first:
+      1: 100352
+    second: plant:pasted__pasted__pasted__group14 2
+  - first:
+      1: 100354
+    second: plant:pasted__pasted__pasted__group15
+  - first:
+      1: 100356
+    second: plant:pasted__pasted__pasted__group16
+  - first:
+      1: 100358
+    second: plant:pasted__pasted__pasted__group17
+  - first:
+      1: 100360
+    second: plant:pasted__pasted__pasted__group19
+  - first:
+      1: 100362
+    second: plant:pasted__pasted__pasted__group19 1
+  - first:
+      1: 100364
+    second: plant:pasted__pasted__pasted__group19 2
+  - first:
+      1: 100366
+    second: plant:pasted__pasted__pasted__group20
+  - first:
+      1: 100368
+    second: plant:pasted__pasted__pasted__group3
+  - first:
+      1: 100370
+    second: plant:pasted__pasted__pasted__group3 1
+  - first:
+      1: 100372
+    second: plant:pasted__pasted__pasted__group3 10
+  - first:
+      1: 100374
+    second: plant:pasted__pasted__pasted__group3 11
+  - first:
+      1: 100376
+    second: plant:pasted__pasted__pasted__group3 12
+  - first:
+      1: 100378
+    second: plant:pasted__pasted__pasted__group3 13
+  - first:
+      1: 100380
+    second: plant:pasted__pasted__pasted__group3 14
+  - first:
+      1: 100382
+    second: plant:pasted__pasted__pasted__group3 15
+  - first:
+      1: 100384
+    second: plant:pasted__pasted__pasted__group3 16
+  - first:
+      1: 100386
+    second: plant:pasted__pasted__pasted__group3 17
+  - first:
+      1: 100388
+    second: plant:pasted__pasted__pasted__group3 18
+  - first:
+      1: 100390
+    second: plant:pasted__pasted__pasted__group3 19
+  - first:
+      1: 100392
+    second: plant:pasted__pasted__pasted__group3 2
+  - first:
+      1: 100394
+    second: plant:pasted__pasted__pasted__group3 20
+  - first:
+      1: 100396
+    second: plant:pasted__pasted__pasted__group3 21
+  - first:
+      1: 100398
+    second: plant:pasted__pasted__pasted__group3 22
+  - first:
+      1: 100400
+    second: plant:pasted__pasted__pasted__group3 23
+  - first:
+      1: 100402
+    second: plant:pasted__pasted__pasted__group3 24
+  - first:
+      1: 100404
+    second: plant:pasted__pasted__pasted__group3 3
+  - first:
+      1: 100406
+    second: plant:pasted__pasted__pasted__group3 4
+  - first:
+      1: 100408
+    second: plant:pasted__pasted__pasted__group3 5
+  - first:
+      1: 100410
+    second: plant:pasted__pasted__pasted__group3 6
+  - first:
+      1: 100412
+    second: plant:pasted__pasted__pasted__group3 7
+  - first:
+      1: 100414
+    second: plant:pasted__pasted__pasted__group3 8
+  - first:
+      1: 100416
+    second: plant:pasted__pasted__pasted__group3 9
+  - first:
+      1: 100418
+    second: plant:pasted__pasted__pasted__group4
+  - first:
+      1: 100420
+    second: plant:pasted__pasted__pasted__group4 1
+  - first:
+      1: 100422
+    second: plant:pasted__pasted__pasted__group4 10
+  - first:
+      1: 100424
+    second: plant:pasted__pasted__pasted__group4 11
+  - first:
+      1: 100426
+    second: plant:pasted__pasted__pasted__group4 12
+  - first:
+      1: 100428
+    second: plant:pasted__pasted__pasted__group4 13
+  - first:
+      1: 100430
+    second: plant:pasted__pasted__pasted__group4 14
+  - first:
+      1: 100432
+    second: plant:pasted__pasted__pasted__group4 15
+  - first:
+      1: 100434
+    second: plant:pasted__pasted__pasted__group4 16
+  - first:
+      1: 100436
+    second: plant:pasted__pasted__pasted__group4 17
+  - first:
+      1: 100438
+    second: plant:pasted__pasted__pasted__group4 18
+  - first:
+      1: 100440
+    second: plant:pasted__pasted__pasted__group4 19
+  - first:
+      1: 100442
+    second: plant:pasted__pasted__pasted__group4 2
+  - first:
+      1: 100444
+    second: plant:pasted__pasted__pasted__group4 20
+  - first:
+      1: 100446
+    second: plant:pasted__pasted__pasted__group4 21
+  - first:
+      1: 100448
+    second: plant:pasted__pasted__pasted__group4 22
+  - first:
+      1: 100450
+    second: plant:pasted__pasted__pasted__group4 3
+  - first:
+      1: 100452
+    second: plant:pasted__pasted__pasted__group4 4
+  - first:
+      1: 100454
+    second: plant:pasted__pasted__pasted__group4 5
+  - first:
+      1: 100456
+    second: plant:pasted__pasted__pasted__group4 6
+  - first:
+      1: 100458
+    second: plant:pasted__pasted__pasted__group4 7
+  - first:
+      1: 100460
+    second: plant:pasted__pasted__pasted__group4 8
+  - first:
+      1: 100462
+    second: plant:pasted__pasted__pasted__group4 9
+  - first:
+      1: 100464
+    second: plant:pasted__pasted__pasted__pasted__group13
+  - first:
+      1: 100466
+    second: plant:pasted__pasted__pasted__pasted__group14
+  - first:
+      1: 100468
+    second: plant:pasted__pasted__pasted__pasted__group3
+  - first:
+      1: 100470
+    second: plant:pasted__pasted__pasted__pasted__group3 1
+  - first:
+      1: 100472
+    second: plant:pasted__pasted__pasted__pasted__group3 10
+  - first:
+      1: 100474
+    second: plant:pasted__pasted__pasted__pasted__group3 11
+  - first:
+      1: 100476
+    second: plant:pasted__pasted__pasted__pasted__group3 12
+  - first:
+      1: 100478
+    second: plant:pasted__pasted__pasted__pasted__group3 13
+  - first:
+      1: 100480
+    second: plant:pasted__pasted__pasted__pasted__group3 14
+  - first:
+      1: 100482
+    second: plant:pasted__pasted__pasted__pasted__group3 15
+  - first:
+      1: 100484
+    second: plant:pasted__pasted__pasted__pasted__group3 16
+  - first:
+      1: 100486
+    second: plant:pasted__pasted__pasted__pasted__group3 17
+  - first:
+      1: 100488
+    second: plant:pasted__pasted__pasted__pasted__group3 18
+  - first:
+      1: 100490
+    second: plant:pasted__pasted__pasted__pasted__group3 19
+  - first:
+      1: 100492
+    second: plant:pasted__pasted__pasted__pasted__group3 2
+  - first:
+      1: 100494
+    second: plant:pasted__pasted__pasted__pasted__group3 20
+  - first:
+      1: 100496
+    second: plant:pasted__pasted__pasted__pasted__group3 21
+  - first:
+      1: 100498
+    second: plant:pasted__pasted__pasted__pasted__group3 22
+  - first:
+      1: 100500
+    second: plant:pasted__pasted__pasted__pasted__group3 3
+  - first:
+      1: 100502
+    second: plant:pasted__pasted__pasted__pasted__group3 4
+  - first:
+      1: 100504
+    second: plant:pasted__pasted__pasted__pasted__group3 5
+  - first:
+      1: 100506
+    second: plant:pasted__pasted__pasted__pasted__group3 6
+  - first:
+      1: 100508
+    second: plant:pasted__pasted__pasted__pasted__group3 7
+  - first:
+      1: 100510
+    second: plant:pasted__pasted__pasted__pasted__group3 8
+  - first:
+      1: 100512
+    second: plant:pasted__pasted__pasted__pasted__group3 9
+  - first:
+      1: 100514
+    second: plant:pasted__pasted__pasted__pasted__group4
+  - first:
+      1: 100516
+    second: plant:pasted__pasted__pasted__pasted__group4 1
+  - first:
+      1: 100518
+    second: plant:pasted__pasted__pasted__pasted__group4 10
+  - first:
+      1: 100520
+    second: plant:pasted__pasted__pasted__pasted__group4 11
+  - first:
+      1: 100522
+    second: plant:pasted__pasted__pasted__pasted__group4 12
+  - first:
+      1: 100524
+    second: plant:pasted__pasted__pasted__pasted__group4 2
+  - first:
+      1: 100526
+    second: plant:pasted__pasted__pasted__pasted__group4 3
+  - first:
+      1: 100528
+    second: plant:pasted__pasted__pasted__pasted__group4 4
+  - first:
+      1: 100530
+    second: plant:pasted__pasted__pasted__pasted__group4 5
+  - first:
+      1: 100532
+    second: plant:pasted__pasted__pasted__pasted__group4 6
+  - first:
+      1: 100534
+    second: plant:pasted__pasted__pasted__pasted__group4 7
+  - first:
+      1: 100536
+    second: plant:pasted__pasted__pasted__pasted__group4 8
+  - first:
+      1: 100538
+    second: plant:pasted__pasted__pasted__pasted__group4 9
+  - first:
+      1: 100540
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3
+  - first:
+      1: 100542
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 1
+  - first:
+      1: 100544
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 10
+  - first:
+      1: 100546
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 11
+  - first:
+      1: 100548
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 12
+  - first:
+      1: 100550
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 2
+  - first:
+      1: 100552
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 3
+  - first:
+      1: 100554
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 4
+  - first:
+      1: 100556
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 5
+  - first:
+      1: 100558
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 6
+  - first:
+      1: 100560
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 7
+  - first:
+      1: 100562
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 8
+  - first:
+      1: 100564
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 9
+  - first:
+      1: 100566
+    second: plant:pasted__pasted__pasted__pasted__pasted__group4
+  - first:
+      1: 100568
+    second: plant:pasted__pasted__pasted__pasted__pasted__group4 1
+  - first:
+      1: 100570
+    second: plant:pasted__pasted__pasted__pasted__pasted__pasted__group3
+  - first:
+      1: 100572
+    second: plant:pasted__pasted__pasted__pasted__pasted__pasted__group3 1
+  - first:
+      1: 100574
+    second: things
+  - first:
+      4: 400000
+    second: //RootNode
+  - first:
+      4: 400002
+    second: Base
+  - first:
+      4: 400004
+    second: Centre
+  - first:
+      4: 400006
+    second: Clownfish_Home
+  - first:
+      4: 400008
+    second: group
+  - first:
+      4: 400010
+    second: group32
+  - first:
+      4: 400012
+    second: group33
+  - first:
+      4: 400014
+    second: group34
+  - first:
+      4: 400016
+    second: group35
+  - first:
+      4: 400018
+    second: group36
+  - first:
+      4: 400020
+    second: group37
+  - first:
+      4: 400022
+    second: group38
+  - first:
+      4: 400024
+    second: group39
+  - first:
+      4: 400026
+    second: group40
+  - first:
+      4: 400028
+    second: group41
+  - first:
+      4: 400030
+    second: group42
+  - first:
+      4: 400032
+    second: group43
+  - first:
+      4: 400034
+    second: group44
+  - first:
+      4: 400036
+    second: group45
+  - first:
+      4: 400038
+    second: group46
+  - first:
+      4: 400040
+    second: group47
+  - first:
+      4: 400042
+    second: group48
+  - first:
+      4: 400044
+    second: group49
+  - first:
+      4: 400046
+    second: group50
+  - first:
+      4: 400048
+    second: pasted__pCylinder1
+  - first:
+      4: 400050
+    second: pasted__pCylinder1 1
+  - first:
+      4: 400052
+    second: pasted__pCylinder1 10
+  - first:
+      4: 400054
+    second: pasted__pCylinder1 11
+  - first:
+      4: 400056
+    second: pasted__pCylinder1 12
+  - first:
+      4: 400058
+    second: pasted__pCylinder1 13
+  - first:
+      4: 400060
+    second: pasted__pCylinder1 14
+  - first:
+      4: 400062
+    second: pasted__pCylinder1 15
+  - first:
+      4: 400064
+    second: pasted__pCylinder1 16
+  - first:
+      4: 400066
+    second: pasted__pCylinder1 17
+  - first:
+      4: 400068
+    second: pasted__pCylinder1 18
+  - first:
+      4: 400070
+    second: pasted__pCylinder1 19
+  - first:
+      4: 400072
+    second: pasted__pCylinder1 2
+  - first:
+      4: 400074
+    second: pasted__pCylinder1 3
+  - first:
+      4: 400076
+    second: pasted__pCylinder1 4
+  - first:
+      4: 400078
+    second: pasted__pCylinder1 5
+  - first:
+      4: 400080
+    second: pasted__pCylinder1 6
+  - first:
+      4: 400082
+    second: pasted__pCylinder1 7
+  - first:
+      4: 400084
+    second: pasted__pCylinder1 8
+  - first:
+      4: 400086
+    second: pasted__pCylinder1 9
+  - first:
+      4: 400088
+    second: plant:group11
+  - first:
+      4: 400090
+    second: plant:group12
+  - first:
+      4: 400092
+    second: plant:group13
+  - first:
+      4: 400094
+    second: plant:group14
+  - first:
+      4: 400096
+    second: plant:group15
+  - first:
+      4: 400098
+    second: plant:group16
+  - first:
+      4: 400100
+    second: plant:group17
+  - first:
+      4: 400102
+    second: plant:group18
+  - first:
+      4: 400104
+    second: plant:group19
+  - first:
+      4: 400106
+    second: plant:group20
+  - first:
+      4: 400108
+    second: plant:group21
+  - first:
+      4: 400110
+    second: plant:group22
+  - first:
+      4: 400112
+    second: plant:group23
+  - first:
+      4: 400114
+    second: plant:group24
+  - first:
+      4: 400116
+    second: plant:group25
+  - first:
+      4: 400118
+    second: plant:group26
+  - first:
+      4: 400120
+    second: plant:pasted__group10
+  - first:
+      4: 400122
+    second: plant:pasted__group10 1
+  - first:
+      4: 400124
+    second: plant:pasted__group10 2
+  - first:
+      4: 400126
+    second: plant:pasted__group11
+  - first:
+      4: 400128
+    second: plant:pasted__group11 1
+  - first:
+      4: 400130
+    second: plant:pasted__group11 2
+  - first:
+      4: 400132
+    second: plant:pasted__group12
+  - first:
+      4: 400134
+    second: plant:pasted__group12 1
+  - first:
+      4: 400136
+    second: plant:pasted__group12 2
+  - first:
+      4: 400138
+    second: plant:pasted__group13
+  - first:
+      4: 400140
+    second: plant:pasted__group13 1
+  - first:
+      4: 400142
+    second: plant:pasted__group13 2
+  - first:
+      4: 400144
+    second: plant:pasted__group14
+  - first:
+      4: 400146
+    second: plant:pasted__group14 1
+  - first:
+      4: 400148
+    second: plant:pasted__group14 2
+  - first:
+      4: 400150
+    second: plant:pasted__group15
+  - first:
+      4: 400152
+    second: plant:pasted__group15 1
+  - first:
+      4: 400154
+    second: plant:pasted__group16
+  - first:
+      4: 400156
+    second: plant:pasted__group16 1
+  - first:
+      4: 400158
+    second: plant:pasted__group17
+  - first:
+      4: 400160
+    second: plant:pasted__group17 1
+  - first:
+      4: 400162
+    second: plant:pasted__group18
+  - first:
+      4: 400164
+    second: plant:pasted__group19
+  - first:
+      4: 400166
+    second: plant:pasted__group19 1
+  - first:
+      4: 400168
+    second: plant:pasted__group20
+  - first:
+      4: 400170
+    second: plant:pasted__group20 1
+  - first:
+      4: 400172
+    second: plant:pasted__group21
+  - first:
+      4: 400174
+    second: plant:pasted__group21 1
+  - first:
+      4: 400176
+    second: plant:pasted__group22
+  - first:
+      4: 400178
+    second: plant:pasted__group23
+  - first:
+      4: 400180
+    second: plant:pasted__group23 1
+  - first:
+      4: 400182
+    second: plant:pasted__group23 2
+  - first:
+      4: 400184
+    second: plant:pasted__group4
+  - first:
+      4: 400186
+    second: plant:pasted__group4 1
+  - first:
+      4: 400188
+    second: plant:pasted__group4 10
+  - first:
+      4: 400190
+    second: plant:pasted__group4 2
+  - first:
+      4: 400192
+    second: plant:pasted__group4 3
+  - first:
+      4: 400194
+    second: plant:pasted__group4 4
+  - first:
+      4: 400196
+    second: plant:pasted__group4 5
+  - first:
+      4: 400198
+    second: plant:pasted__group4 6
+  - first:
+      4: 400200
+    second: plant:pasted__group4 7
+  - first:
+      4: 400202
+    second: plant:pasted__group4 8
+  - first:
+      4: 400204
+    second: plant:pasted__group4 9
+  - first:
+      4: 400206
+    second: plant:pasted__group5
+  - first:
+      4: 400208
+    second: plant:pasted__pasted__group10
+  - first:
+      4: 400210
+    second: plant:pasted__pasted__group10 1
+  - first:
+      4: 400212
+    second: plant:pasted__pasted__group10 2
+  - first:
+      4: 400214
+    second: plant:pasted__pasted__group11
+  - first:
+      4: 400216
+    second: plant:pasted__pasted__group11 1
+  - first:
+      4: 400218
+    second: plant:pasted__pasted__group11 2
+  - first:
+      4: 400220
+    second: plant:pasted__pasted__group12
+  - first:
+      4: 400222
+    second: plant:pasted__pasted__group12 1
+  - first:
+      4: 400224
+    second: plant:pasted__pasted__group12 2
+  - first:
+      4: 400226
+    second: plant:pasted__pasted__group13
+  - first:
+      4: 400228
+    second: plant:pasted__pasted__group13 1
+  - first:
+      4: 400230
+    second: plant:pasted__pasted__group13 2
+  - first:
+      4: 400232
+    second: plant:pasted__pasted__group14
+  - first:
+      4: 400234
+    second: plant:pasted__pasted__group14 1
+  - first:
+      4: 400236
+    second: plant:pasted__pasted__group14 2
+  - first:
+      4: 400238
+    second: plant:pasted__pasted__group15
+  - first:
+      4: 400240
+    second: plant:pasted__pasted__group16
+  - first:
+      4: 400242
+    second: plant:pasted__pasted__group16 1
+  - first:
+      4: 400244
+    second: plant:pasted__pasted__group17
+  - first:
+      4: 400246
+    second: plant:pasted__pasted__group17 1
+  - first:
+      4: 400248
+    second: plant:pasted__pasted__group17 2
+  - first:
+      4: 400250
+    second: plant:pasted__pasted__group18
+  - first:
+      4: 400252
+    second: plant:pasted__pasted__group19
+  - first:
+      4: 400254
+    second: plant:pasted__pasted__group20
+  - first:
+      4: 400256
+    second: plant:pasted__pasted__group20 1
+  - first:
+      4: 400258
+    second: plant:pasted__pasted__group21
+  - first:
+      4: 400260
+    second: plant:pasted__pasted__group22
+  - first:
+      4: 400262
+    second: plant:pasted__pasted__group22 1
+  - first:
+      4: 400264
+    second: plant:pasted__pasted__group22 2
+  - first:
+      4: 400266
+    second: plant:pasted__pasted__group3
+  - first:
+      4: 400268
+    second: plant:pasted__pasted__group3 1
+  - first:
+      4: 400270
+    second: plant:pasted__pasted__group3 10
+  - first:
+      4: 400272
+    second: plant:pasted__pasted__group3 11
+  - first:
+      4: 400274
+    second: plant:pasted__pasted__group3 2
+  - first:
+      4: 400276
+    second: plant:pasted__pasted__group3 3
+  - first:
+      4: 400278
+    second: plant:pasted__pasted__group3 4
+  - first:
+      4: 400280
+    second: plant:pasted__pasted__group3 5
+  - first:
+      4: 400282
+    second: plant:pasted__pasted__group3 6
+  - first:
+      4: 400284
+    second: plant:pasted__pasted__group3 7
+  - first:
+      4: 400286
+    second: plant:pasted__pasted__group3 8
+  - first:
+      4: 400288
+    second: plant:pasted__pasted__group3 9
+  - first:
+      4: 400290
+    second: plant:pasted__pasted__group4
+  - first:
+      4: 400292
+    second: plant:pasted__pasted__group4 1
+  - first:
+      4: 400294
+    second: plant:pasted__pasted__group4 10
+  - first:
+      4: 400296
+    second: plant:pasted__pasted__group4 11
+  - first:
+      4: 400298
+    second: plant:pasted__pasted__group4 12
+  - first:
+      4: 400300
+    second: plant:pasted__pasted__group4 13
+  - first:
+      4: 400302
+    second: plant:pasted__pasted__group4 14
+  - first:
+      4: 400304
+    second: plant:pasted__pasted__group4 15
+  - first:
+      4: 400306
+    second: plant:pasted__pasted__group4 16
+  - first:
+      4: 400308
+    second: plant:pasted__pasted__group4 17
+  - first:
+      4: 400310
+    second: plant:pasted__pasted__group4 18
+  - first:
+      4: 400312
+    second: plant:pasted__pasted__group4 19
+  - first:
+      4: 400314
+    second: plant:pasted__pasted__group4 2
+  - first:
+      4: 400316
+    second: plant:pasted__pasted__group4 20
+  - first:
+      4: 400318
+    second: plant:pasted__pasted__group4 21
+  - first:
+      4: 400320
+    second: plant:pasted__pasted__group4 22
+  - first:
+      4: 400322
+    second: plant:pasted__pasted__group4 23
+  - first:
+      4: 400324
+    second: plant:pasted__pasted__group4 24
+  - first:
+      4: 400326
+    second: plant:pasted__pasted__group4 3
+  - first:
+      4: 400328
+    second: plant:pasted__pasted__group4 4
+  - first:
+      4: 400330
+    second: plant:pasted__pasted__group4 5
+  - first:
+      4: 400332
+    second: plant:pasted__pasted__group4 6
+  - first:
+      4: 400334
+    second: plant:pasted__pasted__group4 7
+  - first:
+      4: 400336
+    second: plant:pasted__pasted__group4 8
+  - first:
+      4: 400338
+    second: plant:pasted__pasted__group4 9
+  - first:
+      4: 400340
+    second: plant:pasted__pasted__pasted__group10
+  - first:
+      4: 400342
+    second: plant:pasted__pasted__pasted__group11
+  - first:
+      4: 400344
+    second: plant:pasted__pasted__pasted__group12
+  - first:
+      4: 400346
+    second: plant:pasted__pasted__pasted__group13
+  - first:
+      4: 400348
+    second: plant:pasted__pasted__pasted__group14
+  - first:
+      4: 400350
+    second: plant:pasted__pasted__pasted__group14 1
+  - first:
+      4: 400352
+    second: plant:pasted__pasted__pasted__group14 2
+  - first:
+      4: 400354
+    second: plant:pasted__pasted__pasted__group15
+  - first:
+      4: 400356
+    second: plant:pasted__pasted__pasted__group16
+  - first:
+      4: 400358
+    second: plant:pasted__pasted__pasted__group17
+  - first:
+      4: 400360
+    second: plant:pasted__pasted__pasted__group19
+  - first:
+      4: 400362
+    second: plant:pasted__pasted__pasted__group19 1
+  - first:
+      4: 400364
+    second: plant:pasted__pasted__pasted__group19 2
+  - first:
+      4: 400366
+    second: plant:pasted__pasted__pasted__group20
+  - first:
+      4: 400368
+    second: plant:pasted__pasted__pasted__group3
+  - first:
+      4: 400370
+    second: plant:pasted__pasted__pasted__group3 1
+  - first:
+      4: 400372
+    second: plant:pasted__pasted__pasted__group3 10
+  - first:
+      4: 400374
+    second: plant:pasted__pasted__pasted__group3 11
+  - first:
+      4: 400376
+    second: plant:pasted__pasted__pasted__group3 12
+  - first:
+      4: 400378
+    second: plant:pasted__pasted__pasted__group3 13
+  - first:
+      4: 400380
+    second: plant:pasted__pasted__pasted__group3 14
+  - first:
+      4: 400382
+    second: plant:pasted__pasted__pasted__group3 15
+  - first:
+      4: 400384
+    second: plant:pasted__pasted__pasted__group3 16
+  - first:
+      4: 400386
+    second: plant:pasted__pasted__pasted__group3 17
+  - first:
+      4: 400388
+    second: plant:pasted__pasted__pasted__group3 18
+  - first:
+      4: 400390
+    second: plant:pasted__pasted__pasted__group3 19
+  - first:
+      4: 400392
+    second: plant:pasted__pasted__pasted__group3 2
+  - first:
+      4: 400394
+    second: plant:pasted__pasted__pasted__group3 20
+  - first:
+      4: 400396
+    second: plant:pasted__pasted__pasted__group3 21
+  - first:
+      4: 400398
+    second: plant:pasted__pasted__pasted__group3 22
+  - first:
+      4: 400400
+    second: plant:pasted__pasted__pasted__group3 23
+  - first:
+      4: 400402
+    second: plant:pasted__pasted__pasted__group3 24
+  - first:
+      4: 400404
+    second: plant:pasted__pasted__pasted__group3 3
+  - first:
+      4: 400406
+    second: plant:pasted__pasted__pasted__group3 4
+  - first:
+      4: 400408
+    second: plant:pasted__pasted__pasted__group3 5
+  - first:
+      4: 400410
+    second: plant:pasted__pasted__pasted__group3 6
+  - first:
+      4: 400412
+    second: plant:pasted__pasted__pasted__group3 7
+  - first:
+      4: 400414
+    second: plant:pasted__pasted__pasted__group3 8
+  - first:
+      4: 400416
+    second: plant:pasted__pasted__pasted__group3 9
+  - first:
+      4: 400418
+    second: plant:pasted__pasted__pasted__group4
+  - first:
+      4: 400420
+    second: plant:pasted__pasted__pasted__group4 1
+  - first:
+      4: 400422
+    second: plant:pasted__pasted__pasted__group4 10
+  - first:
+      4: 400424
+    second: plant:pasted__pasted__pasted__group4 11
+  - first:
+      4: 400426
+    second: plant:pasted__pasted__pasted__group4 12
+  - first:
+      4: 400428
+    second: plant:pasted__pasted__pasted__group4 13
+  - first:
+      4: 400430
+    second: plant:pasted__pasted__pasted__group4 14
+  - first:
+      4: 400432
+    second: plant:pasted__pasted__pasted__group4 15
+  - first:
+      4: 400434
+    second: plant:pasted__pasted__pasted__group4 16
+  - first:
+      4: 400436
+    second: plant:pasted__pasted__pasted__group4 17
+  - first:
+      4: 400438
+    second: plant:pasted__pasted__pasted__group4 18
+  - first:
+      4: 400440
+    second: plant:pasted__pasted__pasted__group4 19
+  - first:
+      4: 400442
+    second: plant:pasted__pasted__pasted__group4 2
+  - first:
+      4: 400444
+    second: plant:pasted__pasted__pasted__group4 20
+  - first:
+      4: 400446
+    second: plant:pasted__pasted__pasted__group4 21
+  - first:
+      4: 400448
+    second: plant:pasted__pasted__pasted__group4 22
+  - first:
+      4: 400450
+    second: plant:pasted__pasted__pasted__group4 3
+  - first:
+      4: 400452
+    second: plant:pasted__pasted__pasted__group4 4
+  - first:
+      4: 400454
+    second: plant:pasted__pasted__pasted__group4 5
+  - first:
+      4: 400456
+    second: plant:pasted__pasted__pasted__group4 6
+  - first:
+      4: 400458
+    second: plant:pasted__pasted__pasted__group4 7
+  - first:
+      4: 400460
+    second: plant:pasted__pasted__pasted__group4 8
+  - first:
+      4: 400462
+    second: plant:pasted__pasted__pasted__group4 9
+  - first:
+      4: 400464
+    second: plant:pasted__pasted__pasted__pasted__group13
+  - first:
+      4: 400466
+    second: plant:pasted__pasted__pasted__pasted__group14
+  - first:
+      4: 400468
+    second: plant:pasted__pasted__pasted__pasted__group3
+  - first:
+      4: 400470
+    second: plant:pasted__pasted__pasted__pasted__group3 1
+  - first:
+      4: 400472
+    second: plant:pasted__pasted__pasted__pasted__group3 10
+  - first:
+      4: 400474
+    second: plant:pasted__pasted__pasted__pasted__group3 11
+  - first:
+      4: 400476
+    second: plant:pasted__pasted__pasted__pasted__group3 12
+  - first:
+      4: 400478
+    second: plant:pasted__pasted__pasted__pasted__group3 13
+  - first:
+      4: 400480
+    second: plant:pasted__pasted__pasted__pasted__group3 14
+  - first:
+      4: 400482
+    second: plant:pasted__pasted__pasted__pasted__group3 15
+  - first:
+      4: 400484
+    second: plant:pasted__pasted__pasted__pasted__group3 16
+  - first:
+      4: 400486
+    second: plant:pasted__pasted__pasted__pasted__group3 17
+  - first:
+      4: 400488
+    second: plant:pasted__pasted__pasted__pasted__group3 18
+  - first:
+      4: 400490
+    second: plant:pasted__pasted__pasted__pasted__group3 19
+  - first:
+      4: 400492
+    second: plant:pasted__pasted__pasted__pasted__group3 2
+  - first:
+      4: 400494
+    second: plant:pasted__pasted__pasted__pasted__group3 20
+  - first:
+      4: 400496
+    second: plant:pasted__pasted__pasted__pasted__group3 21
+  - first:
+      4: 400498
+    second: plant:pasted__pasted__pasted__pasted__group3 22
+  - first:
+      4: 400500
+    second: plant:pasted__pasted__pasted__pasted__group3 3
+  - first:
+      4: 400502
+    second: plant:pasted__pasted__pasted__pasted__group3 4
+  - first:
+      4: 400504
+    second: plant:pasted__pasted__pasted__pasted__group3 5
+  - first:
+      4: 400506
+    second: plant:pasted__pasted__pasted__pasted__group3 6
+  - first:
+      4: 400508
+    second: plant:pasted__pasted__pasted__pasted__group3 7
+  - first:
+      4: 400510
+    second: plant:pasted__pasted__pasted__pasted__group3 8
+  - first:
+      4: 400512
+    second: plant:pasted__pasted__pasted__pasted__group3 9
+  - first:
+      4: 400514
+    second: plant:pasted__pasted__pasted__pasted__group4
+  - first:
+      4: 400516
+    second: plant:pasted__pasted__pasted__pasted__group4 1
+  - first:
+      4: 400518
+    second: plant:pasted__pasted__pasted__pasted__group4 10
+  - first:
+      4: 400520
+    second: plant:pasted__pasted__pasted__pasted__group4 11
+  - first:
+      4: 400522
+    second: plant:pasted__pasted__pasted__pasted__group4 12
+  - first:
+      4: 400524
+    second: plant:pasted__pasted__pasted__pasted__group4 2
+  - first:
+      4: 400526
+    second: plant:pasted__pasted__pasted__pasted__group4 3
+  - first:
+      4: 400528
+    second: plant:pasted__pasted__pasted__pasted__group4 4
+  - first:
+      4: 400530
+    second: plant:pasted__pasted__pasted__pasted__group4 5
+  - first:
+      4: 400532
+    second: plant:pasted__pasted__pasted__pasted__group4 6
+  - first:
+      4: 400534
+    second: plant:pasted__pasted__pasted__pasted__group4 7
+  - first:
+      4: 400536
+    second: plant:pasted__pasted__pasted__pasted__group4 8
+  - first:
+      4: 400538
+    second: plant:pasted__pasted__pasted__pasted__group4 9
+  - first:
+      4: 400540
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3
+  - first:
+      4: 400542
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 1
+  - first:
+      4: 400544
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 10
+  - first:
+      4: 400546
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 11
+  - first:
+      4: 400548
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 12
+  - first:
+      4: 400550
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 2
+  - first:
+      4: 400552
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 3
+  - first:
+      4: 400554
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 4
+  - first:
+      4: 400556
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 5
+  - first:
+      4: 400558
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 6
+  - first:
+      4: 400560
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 7
+  - first:
+      4: 400562
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 8
+  - first:
+      4: 400564
+    second: plant:pasted__pasted__pasted__pasted__pasted__group3 9
+  - first:
+      4: 400566
+    second: plant:pasted__pasted__pasted__pasted__pasted__group4
+  - first:
+      4: 400568
+    second: plant:pasted__pasted__pasted__pasted__pasted__group4 1
+  - first:
+      4: 400570
+    second: plant:pasted__pasted__pasted__pasted__pasted__pasted__group3
+  - first:
+      4: 400572
+    second: plant:pasted__pasted__pasted__pasted__pasted__pasted__group3 1
+  - first:
+      4: 400574
+    second: things
+  - first:
+      23: 2300000
+    second: Base
+  - first:
+      23: 2300002
+    second: Centre
+  - first:
+      23: 2300004
+    second: pasted__pCylinder1
+  - first:
+      23: 2300006
+    second: pasted__pCylinder1 1
+  - first:
+      23: 2300008
+    second: pasted__pCylinder1 10
+  - first:
+      23: 2300010
+    second: pasted__pCylinder1 11
+  - first:
+      23: 2300012
+    second: pasted__pCylinder1 12
+  - first:
+      23: 2300014
+    second: pasted__pCylinder1 13
+  - first:
+      23: 2300016
+    second: pasted__pCylinder1 14
+  - first:
+      23: 2300018
+    second: pasted__pCylinder1 15
+  - first:
+      23: 2300020
+    second: pasted__pCylinder1 16
+  - first:
+      23: 2300022
+    second: pasted__pCylinder1 17
+  - first:
+      23: 2300024
+    second: pasted__pCylinder1 18
+  - first:
+      23: 2300026
+    second: pasted__pCylinder1 19
+  - first:
+      23: 2300028
+    second: pasted__pCylinder1 2
+  - first:
+      23: 2300030
+    second: pasted__pCylinder1 3
+  - first:
+      23: 2300032
+    second: pasted__pCylinder1 4
+  - first:
+      23: 2300034
+    second: pasted__pCylinder1 5
+  - first:
+      23: 2300036
+    second: pasted__pCylinder1 6
+  - first:
+      23: 2300038
+    second: pasted__pCylinder1 7
+  - first:
+      23: 2300040
+    second: pasted__pCylinder1 8
+  - first:
+      23: 2300042
+    second: pasted__pCylinder1 9
+  - first:
+      33: 3300000
+    second: Base
+  - first:
+      33: 3300002
+    second: Centre
+  - first:
+      33: 3300004
+    second: pasted__pCylinder1
+  - first:
+      33: 3300006
+    second: pasted__pCylinder1 1
+  - first:
+      33: 3300008
+    second: pasted__pCylinder1 10
+  - first:
+      33: 3300010
+    second: pasted__pCylinder1 11
+  - first:
+      33: 3300012
+    second: pasted__pCylinder1 12
+  - first:
+      33: 3300014
+    second: pasted__pCylinder1 13
+  - first:
+      33: 3300016
+    second: pasted__pCylinder1 14
+  - first:
+      33: 3300018
+    second: pasted__pCylinder1 15
+  - first:
+      33: 3300020
+    second: pasted__pCylinder1 16
+  - first:
+      33: 3300022
+    second: pasted__pCylinder1 17
+  - first:
+      33: 3300024
+    second: pasted__pCylinder1 18
+  - first:
+      33: 3300026
+    second: pasted__pCylinder1 19
+  - first:
+      33: 3300028
+    second: pasted__pCylinder1 2
+  - first:
+      33: 3300030
+    second: pasted__pCylinder1 3
+  - first:
+      33: 3300032
+    second: pasted__pCylinder1 4
+  - first:
+      33: 3300034
+    second: pasted__pCylinder1 5
+  - first:
+      33: 3300036
+    second: pasted__pCylinder1 6
+  - first:
+      33: 3300038
+    second: pasted__pCylinder1 7
+  - first:
+      33: 3300040
+    second: pasted__pCylinder1 8
+  - first:
+      33: 3300042
+    second: pasted__pCylinder1 9
+  - first:
+      43: 4300000
+    second: Centre
+  - first:
+      43: 4300002
+    second: Base
+  - first:
+      43: 4300004
+    second: pasted__pCylinder1
+  - first:
+      43: 4300006
+    second: pasted__pCylinder1
+  - first:
+      43: 4300008
+    second: pasted__pCylinder1
+  - first:
+      43: 4300010
+    second: pasted__pCylinder1
+  - first:
+      43: 4300012
+    second: pasted__pCylinder1
+  - first:
+      43: 4300014
+    second: pasted__pCylinder1
+  - first:
+      43: 4300016
+    second: pasted__pCylinder1
+  - first:
+      43: 4300018
+    second: pasted__pCylinder1
+  - first:
+      43: 4300020
+    second: pasted__pCylinder1
+  - first:
+      43: 4300022
+    second: pasted__pCylinder1
+  - first:
+      43: 4300024
+    second: pasted__pCylinder1
+  - first:
+      43: 4300026
+    second: pasted__pCylinder1
+  - first:
+      43: 4300028
+    second: pasted__pCylinder1
+  - first:
+      43: 4300030
+    second: pasted__pCylinder1
+  - first:
+      43: 4300032
+    second: pasted__pCylinder1
+  - first:
+      43: 4300034
+    second: pasted__pCylinder1
+  - first:
+      43: 4300036
+    second: pasted__pCylinder1
+  - first:
+      43: 4300038
+    second: pasted__pCylinder1
+  - first:
+      43: 4300040
+    second: pasted__pCylinder1
+  - first:
+      43: 4300042
+    second: pasted__pCylinder1
+  - first:
+      95: 9500000
+    second: //RootNode
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 0
+    importVisibility: 0
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 1
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21018, guid: 0000000000000000e000000000000000, type: 0}

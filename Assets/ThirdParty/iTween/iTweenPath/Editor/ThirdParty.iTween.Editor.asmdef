@@ -1,0 +1,7 @@
+{
+    "name": "ThirdParty.iTween.Editor",
+    "rootNamespace": "",
+    "references": ["ThirdParty.iTween"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}
