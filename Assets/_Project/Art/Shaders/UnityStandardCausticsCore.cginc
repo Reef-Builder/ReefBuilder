@@ -246,15 +246,20 @@ inline UnityGI FragmentGI (
 		d.ambient = i_ambientOrLightmapUV.rgb;
 		d.lightmapUV = 0;
 	#endif
-	d.boxMax[0] = unity_SpecCube0_BoxMax;
-	d.boxMin[0] = unity_SpecCube0_BoxMin;
-	d.probePosition[0] = unity_SpecCube0_ProbePosition;
+	// Same guards as Unity's own UnityStandardCore.cginc: these fields only exist when
+	// reflection-probe blending or box projection is enabled for the platform (not on Metal by default).
 	d.probeHDR[0] = unity_SpecCube0_HDR;
-
+	d.probeHDR[1] = unity_SpecCube1_HDR;
+	#if defined(UNITY_SPECCUBE_BLENDING) || defined(UNITY_SPECCUBE_BOX_PROJECTION)
+	d.boxMin[0] = unity_SpecCube0_BoxMin;
+	#endif
+	#ifdef UNITY_SPECCUBE_BOX_PROJECTION
+	d.boxMax[0] = unity_SpecCube0_BoxMax;
+	d.probePosition[0] = unity_SpecCube0_ProbePosition;
 	d.boxMax[1] = unity_SpecCube1_BoxMax;
 	d.boxMin[1] = unity_SpecCube1_BoxMin;
 	d.probePosition[1] = unity_SpecCube1_ProbePosition;
-	d.probeHDR[1] = unity_SpecCube1_HDR;
+	#endif
 
 	return UnityGlobalIllumination (
 		d, occlusion, oneMinusRoughness, normalWorld);

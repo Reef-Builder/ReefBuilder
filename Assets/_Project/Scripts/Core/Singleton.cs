@@ -17,7 +17,7 @@ namespace ReefBuilder
 
         public static T Instance {
             get {
-                if (applicationIsQuitting)
+                if (SingletonLifetime.IsQuitting)
                 {
                     Debug.LogWarning("[Singleton] Instance '" + typeof(T) +
                         "' already destroyed on application quit." +
@@ -63,18 +63,39 @@ namespace ReefBuilder
             }
         }
 
-        private static bool applicationIsQuitting = false;
         /// <summary>
-        /// When Unity quits, it destroys objects in a random order.
-        /// In principle, a Singleton is only destroyed when application quits.
-        /// If any script calls Instance after it have been destroyed, 
-        ///   it will create a buggy ghost object that will stay on the Editor scene
-        ///   even after stopping playing the Application. Really bad!
-        /// So, this was made to be sure we're not creating that buggy ghost object.
+        /// Forget the instance when it is destroyed (for example on a scene change), so the next
+        /// access finds or creates a fresh one. Quitting is tracked separately by SingletonLifetime.
         /// </summary>
         public void OnDestroy()
         {
-            applicationIsQuitting = true;
+            if (_instance == this)
+            {
+                _instance = null;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Whether the application is quitting, shared by every Singleton&lt;T&gt;. Set by Unity's quit event
+    /// (not by a singleton being destroyed, which also happens on scene changes) and reset at the start
+    /// of each Play session, because domain reload is off in the Editor.
+    /// </summary>
+    internal static class SingletonLifetime
+    {
+        public static bool IsQuitting { get; private set; }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void Reset()
+        {
+            IsQuitting = false;
+            Application.quitting -= OnQuitting;
+            Application.quitting += OnQuitting;
+        }
+
+        private static void OnQuitting()
+        {
+            IsQuitting = true;
         }
     }
 }

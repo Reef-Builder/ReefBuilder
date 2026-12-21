@@ -21,47 +21,44 @@ namespace ReefBuilder
 		public Color activeColor;
 		public Color inactiveColor;
 
-		private int game = 0;
 		private bool coralMenuVisible = true;
 		private bool menuOpen = false;
 
 	    private float originalAnchorMinY;
 	    public float anchorMinYToRemoveWhenDisabled = 0.005f;
 
-	    // Use this for initialization
 	    void Start () {
-			DontDestroyOnLoad(transform.gameObject);
+	        // The Menu scene's controller only starts and loads games; the in-game panels
+	        // it would set up exist only in MainGame. (This used to throw and, with
+	        // DontDestroyOnLoad, left an extra controller alive after every visit to the menu.)
+	        if (coralToggle == null) {
+	            return;
+	        }
 
 	        originalAnchorMinY = coralToggle.GetComponent<RectTransform>().anchorMin.y;
 
 	        coralMenuVisible = !coralMenuVisible;
 	        SwitchMenuMode(!coralMenuVisible);
 		}
-	
-		// Update is called once per frame
-		void Update () {
-		
-		}
 
 		public void NewGame(int game) {
+	        // Record the slot before loading, or MainGame loads (and later saves over)
+	        // whichever slot was used last.
+	        PersistentSettings.Instance.SaveGameId = game;
 			SceneManager.LoadScene ("MainGame");
-	        this.game = game;
 		}
 
 		public void LoadGame(int game) {
-	        this.game = game;
-
-	        PersistentSettings.Instance.SaveGameId = this.game;
-
-			SceneManager.LoadScene ("MainGame");    
+	        PersistentSettings.Instance.SaveGameId = game;
+			SceneManager.LoadScene ("MainGame");
 	    }
 
 		public void SaveCurrentGame() {
-			SaveLoad.Save (game);
+			SaveLoad.Save (PersistentSettings.Instance.SaveGameId);
 		}
 
 		public void SaveAndExit() {
-			SaveLoad.Save (game);
+			SaveLoad.Save (PersistentSettings.Instance.SaveGameId);
 			SceneManager.LoadScene ("Menu");
 		}
 

@@ -116,6 +116,29 @@ $U command editor.playmode stop
 # then turn auto_tick and run_in_background back off
 ```
 
+### Testing on an iPhone
+
+The target device is an iPhone, and the game runs landscape only.
+
+**One-time setup (a person has to do this):**
+1. Install the current Xcode from the App Store, then run `sudo xcode-select -s /Applications/Xcode.app`.
+2. In Xcode, go to Settings > Accounts and sign in with an Apple ID. A free personal team is enough for USB installs; those apps expire after 7 days. TestFlight needs the paid program.
+3. Copy the team ID shown there and `export REEF_APPLE_TEAM_ID=<team id>` in your shell profile.
+4. On the iPhone, turn on Settings > Privacy & Security > Developer Mode, connect it by USB once, and trust the Mac.
+
+**Each iteration:**
+
+```bash
+tools/ios-run.sh          # Unity → Xcode project (Builds/iOS) → xcodebuild → install → launch
+tools/ios-run.sh --xcode  # reuse the existing Xcode project (skips the Unity step)
+```
+
+- The Unity step runs `ReefBuilder.Builds.BuildIOS()`. It goes through the open Editor when there is one; otherwise it runs a batch-mode Editor.
+- After the first build it *appends* to `Builds/iOS`, so Xcode only recompiles what changed. The first build also switches the Editor to the iOS platform, which takes several minutes.
+- `Builds/` is ignored by git.
+- For UI layout, use **Window > General > Device Simulator** with an iPhone selected. It applies the iPhone's resolution and notch safe areas in Play mode with no build.
+- Custom shaders must compile for **Metal**. A shader that's fine in the macOS Editor can still fail on the device. Check the console after an iOS build for `Shader error ... (on metal)`.
+
 ## 5. Gotchas
 
 - **Auto-refresh is off.** After you write files on disk, call `AssetDatabase.Refresh()` before you recompile, or Unity won't see the change.
