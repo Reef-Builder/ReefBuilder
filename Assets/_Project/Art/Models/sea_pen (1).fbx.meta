@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 704caf9cd6c1120468adf7c08aa6a96c
+guid: 51d2c3992b77e404286a4fb24c51d681
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable:
@@ -17,7 +17,7 @@ ModelImporter:
     second: //RootNode
   - first:
       43: 4300000
-    second: pCube26
+    second: sea_pen1
   - first:
       95: 9500000
     second: //RootNode
@@ -28,13 +28,28 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: blinn6
-    second: {fileID: 2100000, guid: c6c8b1c1f8d16504cbf85ab4b7e8e2de, type: 2}
+      name: Frill
+    second: {fileID: 2100000, guid: 4934872018c56864c8a25a42b3c9140a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blinn5
+    second: {fileID: 2100000, guid: feb58bddbc0a2df4d8c8fbf4a10a3436, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: body
+    second: {fileID: 2100000, guid: feb58bddbc0a2df4d8c8fbf4a10a3436, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: frill1
+    second: {fileID: 2100000, guid: 4934872018c56864c8a25a42b3c9140a, type: 2}
   materials:
-    materialImportMode: 1
+    materialImportMode: 2
     materialName: 0
     materialSearch: 1
-    materialLocation: 0
+    materialLocation: 1
     searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4

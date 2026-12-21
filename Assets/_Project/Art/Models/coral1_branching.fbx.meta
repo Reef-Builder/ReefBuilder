@@ -298,13 +298,18 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Branching Coral Texture
+    second: {fileID: 2100000, guid: 94325b37f87df4ccf9c36613b4ec9ab5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Branching_Coral_Texture
     second: {fileID: 2100000, guid: 94325b37f87df4ccf9c36613b4ec9ab5, type: 2}
   materials:
-    materialImportMode: 1
+    materialImportMode: 2
     materialName: 0
     materialSearch: 1
-    materialLocation: 0
+    materialLocation: 1
     searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4
