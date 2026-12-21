@@ -34,7 +34,7 @@ public static class SaveLoad
 
     public static GameData Deserialize(Stream stream)
     {
-        var bf = new BinaryFormatter();
+        var bf = new BinaryFormatter { Binder = new LegacySaveBinder() };
         return (GameData)bf.Deserialize(stream);
     }
 

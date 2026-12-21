@@ -1,0 +1,6 @@
+{
+    "name": "ReefBuilder",
+    "rootNamespace": "ReefBuilder",
+    "references": ["UnityEngine.UI", "ThirdParty.iTween", "ThirdParty.ImageEffects"],
+    "autoReferenced": true
+}
