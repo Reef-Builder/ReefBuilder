@@ -1,88 +1,209 @@
 fileFormatVersion: 2
 guid: 8530ed9e7f57941299ea8cabcd2488b5
-timeCreated: 1464907752
-licenseType: Free
 ModelImporter:
-  serializedVersion: 19
-  fileIDToRecycleName:
-    100000: Fish_body
-    100002: joint1
-    100004: joint10
-    100006: joint11
-    100008: joint12
-    100010: joint13
-    100012: joint14
-    100014: joint15
-    100016: joint16
-    100018: joint17
-    100020: joint18
-    100022: joint19
-    100024: joint2
-    100026: joint20
-    100028: joint21
-    100030: joint22
-    100032: joint23
-    100034: joint24
-    100036: joint25
-    100038: joint3
-    100040: joint4
-    100042: joint9
-    100044: left_eye
-    100046: //RootNode
-    100048: Right_eye
-    400000: Fish_body
-    400002: joint1
-    400004: joint10
-    400006: joint11
-    400008: joint12
-    400010: joint13
-    400012: joint14
-    400014: joint15
-    400016: joint16
-    400018: joint17
-    400020: joint18
-    400022: joint19
-    400024: joint2
-    400026: joint20
-    400028: joint21
-    400030: joint22
-    400032: joint23
-    400034: joint24
-    400036: joint25
-    400038: joint3
-    400040: joint4
-    400042: joint9
-    400044: left_eye
-    400046: //RootNode
-    400048: Right_eye
-    4300000: Fish_body
-    4300002: left_eye
-    4300004: Right_eye
-    7400000: Take 001
-    9500000: //RootNode
-    13700000: Fish_body
-    13700002: left_eye
-    13700004: Right_eye
+  serializedVersion: 24600
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Fish_body
+  - first:
+      1: 100002
+    second: joint1
+  - first:
+      1: 100004
+    second: joint10
+  - first:
+      1: 100006
+    second: joint11
+  - first:
+      1: 100008
+    second: joint12
+  - first:
+      1: 100010
+    second: joint13
+  - first:
+      1: 100012
+    second: joint14
+  - first:
+      1: 100014
+    second: joint15
+  - first:
+      1: 100016
+    second: joint16
+  - first:
+      1: 100018
+    second: joint17
+  - first:
+      1: 100020
+    second: joint18
+  - first:
+      1: 100022
+    second: joint19
+  - first:
+      1: 100024
+    second: joint2
+  - first:
+      1: 100026
+    second: joint20
+  - first:
+      1: 100028
+    second: joint21
+  - first:
+      1: 100030
+    second: joint22
+  - first:
+      1: 100032
+    second: joint23
+  - first:
+      1: 100034
+    second: joint24
+  - first:
+      1: 100036
+    second: joint25
+  - first:
+      1: 100038
+    second: joint3
+  - first:
+      1: 100040
+    second: joint4
+  - first:
+      1: 100042
+    second: joint9
+  - first:
+      1: 100044
+    second: left_eye
+  - first:
+      1: 100046
+    second: //RootNode
+  - first:
+      1: 100048
+    second: Right_eye
+  - first:
+      4: 400000
+    second: Fish_body
+  - first:
+      4: 400002
+    second: joint1
+  - first:
+      4: 400004
+    second: joint10
+  - first:
+      4: 400006
+    second: joint11
+  - first:
+      4: 400008
+    second: joint12
+  - first:
+      4: 400010
+    second: joint13
+  - first:
+      4: 400012
+    second: joint14
+  - first:
+      4: 400014
+    second: joint15
+  - first:
+      4: 400016
+    second: joint16
+  - first:
+      4: 400018
+    second: joint17
+  - first:
+      4: 400020
+    second: joint18
+  - first:
+      4: 400022
+    second: joint19
+  - first:
+      4: 400024
+    second: joint2
+  - first:
+      4: 400026
+    second: joint20
+  - first:
+      4: 400028
+    second: joint21
+  - first:
+      4: 400030
+    second: joint22
+  - first:
+      4: 400032
+    second: joint23
+  - first:
+      4: 400034
+    second: joint24
+  - first:
+      4: 400036
+    second: joint25
+  - first:
+      4: 400038
+    second: joint3
+  - first:
+      4: 400040
+    second: joint4
+  - first:
+      4: 400042
+    second: joint9
+  - first:
+      4: 400044
+    second: left_eye
+  - first:
+      4: 400046
+    second: //RootNode
+  - first:
+      4: 400048
+    second: Right_eye
+  - first:
+      43: 4300000
+    second: Fish_body
+  - first:
+      43: 4300002
+    second: left_eye
+  - first:
+      43: 4300004
+    second: Right_eye
+  - first:
+      74: 7400000
+    second: Take 001
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Fish_body
+  - first:
+      137: 13700002
+    second: left_eye
+  - first:
+      137: 13700004
+    second: Right_eye
+  externalObjects: {}
   materials:
-    importMaterials: 1
+    materialImportMode: 1
     materialName: 0
     materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
-    resampleRotations: 1
+    resampleCurves: 1
     optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
     motionNodeName: 
     animationImportErrors: 
     animationImportWarnings: 
     animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
     animationCompression: 1
     animationRotationError: 0.5
     animationPositionError: 0.5
     animationScaleError: 0.5
     animationWrapMode: 0
     extraExposedTransformPaths: []
+    extraUserProperties: []
     clipAnimations: []
     isReadable: 1
   meshes:
@@ -90,25 +211,57 @@ ModelImporter:
     globalScale: 1
     meshCompression: 0
     addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 0
+    importVisibility: 0
     importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
     swapUVChannels: 0
     generateSecondaryUV: 0
     useFileUnits: 1
-    optimizeMeshForGPU: 1
     keepQuads: 0
     weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
     secondaryUVAngleDistortion: 8
     secondaryUVAreaDistortion: 15.000001
     secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
     useFileScale: 1
+    strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
     normalImportMode: 0
     tangentImportMode: 3
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 1
+  referencedClips: []
   importAnimation: 1
-  copyAvatar: 0
   humanDescription:
+    serializedVersion: 3
     human: []
     skeleton: []
     armTwist: 0.5
@@ -118,12 +271,21 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
+    globalScale: 1
     rootMotionBoneName: 
     hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
   lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
   additionalBone: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+  script: {fileID: 21018, guid: 0000000000000000e000000000000000, type: 0}

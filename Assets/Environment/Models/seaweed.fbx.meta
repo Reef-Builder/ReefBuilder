@@ -1,94 +1,227 @@
 fileFormatVersion: 2
 guid: 0efed4f8258134a35a74213112a1b3a3
-timeCreated: 1463283309
-licenseType: Free
 ModelImporter:
-  serializedVersion: 19
-  fileIDToRecycleName:
-    100000: leaf1
-    100002: leaf1 1
-    100004: leaf1_1
-    100006: leaf1_2
-    100008: leaf1_3
-    100010: leaf2
-    100012: leaf2_1
-    100014: leaf2_2
-    100016: leaf2_3
-    100018: leaf3
-    100020: leaf3_1
-    100022: leaf3_2
-    100024: leaf3_3
-    100026: leaf4
-    100028: leaf4 1
-    100030: leaf4_1
-    100032: leaf4_2
-    100034: leaf4_3
-    100036: pCylinder2
-    100038: pCylinder3
-    100040: pCylinder4
-    100042: pCylinder5
-    100044: root
-    100046: Seaweed
-    100048: //RootNode
-    100050: transform154
-    100052: transform155
-    100054: transform156
-    100056: transform157
-    100058: transform158
-    400000: leaf1
-    400002: leaf1 1
-    400004: leaf1_1
-    400006: leaf1_2
-    400008: leaf1_3
-    400010: leaf2
-    400012: leaf2_1
-    400014: leaf2_2
-    400016: leaf2_3
-    400018: leaf3
-    400020: leaf3_1
-    400022: leaf3_2
-    400024: leaf3_3
-    400026: leaf4
-    400028: leaf4 1
-    400030: leaf4_1
-    400032: leaf4_2
-    400034: leaf4_3
-    400036: pCylinder2
-    400038: pCylinder3
-    400040: pCylinder4
-    400042: pCylinder5
-    400044: root
-    400046: Seaweed
-    400048: //RootNode
-    400050: transform154
-    400052: transform155
-    400054: transform156
-    400056: transform157
-    400058: transform158
-    4300000: Seaweed
-    7400000: Take 001
-    9500000: //RootNode
-    13700000: Seaweed
+  serializedVersion: 24600
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: leaf1
+  - first:
+      1: 100002
+    second: leaf1 1
+  - first:
+      1: 100004
+    second: leaf1_1
+  - first:
+      1: 100006
+    second: leaf1_2
+  - first:
+      1: 100008
+    second: leaf1_3
+  - first:
+      1: 100010
+    second: leaf2
+  - first:
+      1: 100012
+    second: leaf2_1
+  - first:
+      1: 100014
+    second: leaf2_2
+  - first:
+      1: 100016
+    second: leaf2_3
+  - first:
+      1: 100018
+    second: leaf3
+  - first:
+      1: 100020
+    second: leaf3_1
+  - first:
+      1: 100022
+    second: leaf3_2
+  - first:
+      1: 100024
+    second: leaf3_3
+  - first:
+      1: 100026
+    second: leaf4
+  - first:
+      1: 100028
+    second: leaf4 1
+  - first:
+      1: 100030
+    second: leaf4_1
+  - first:
+      1: 100032
+    second: leaf4_2
+  - first:
+      1: 100034
+    second: leaf4_3
+  - first:
+      1: 100036
+    second: pCylinder2
+  - first:
+      1: 100038
+    second: pCylinder3
+  - first:
+      1: 100040
+    second: pCylinder4
+  - first:
+      1: 100042
+    second: pCylinder5
+  - first:
+      1: 100044
+    second: root
+  - first:
+      1: 100046
+    second: Seaweed
+  - first:
+      1: 100048
+    second: //RootNode
+  - first:
+      1: 100050
+    second: transform154
+  - first:
+      1: 100052
+    second: transform155
+  - first:
+      1: 100054
+    second: transform156
+  - first:
+      1: 100056
+    second: transform157
+  - first:
+      1: 100058
+    second: transform158
+  - first:
+      4: 400000
+    second: leaf1
+  - first:
+      4: 400002
+    second: leaf1 1
+  - first:
+      4: 400004
+    second: leaf1_1
+  - first:
+      4: 400006
+    second: leaf1_2
+  - first:
+      4: 400008
+    second: leaf1_3
+  - first:
+      4: 400010
+    second: leaf2
+  - first:
+      4: 400012
+    second: leaf2_1
+  - first:
+      4: 400014
+    second: leaf2_2
+  - first:
+      4: 400016
+    second: leaf2_3
+  - first:
+      4: 400018
+    second: leaf3
+  - first:
+      4: 400020
+    second: leaf3_1
+  - first:
+      4: 400022
+    second: leaf3_2
+  - first:
+      4: 400024
+    second: leaf3_3
+  - first:
+      4: 400026
+    second: leaf4
+  - first:
+      4: 400028
+    second: leaf4 1
+  - first:
+      4: 400030
+    second: leaf4_1
+  - first:
+      4: 400032
+    second: leaf4_2
+  - first:
+      4: 400034
+    second: leaf4_3
+  - first:
+      4: 400036
+    second: pCylinder2
+  - first:
+      4: 400038
+    second: pCylinder3
+  - first:
+      4: 400040
+    second: pCylinder4
+  - first:
+      4: 400042
+    second: pCylinder5
+  - first:
+      4: 400044
+    second: root
+  - first:
+      4: 400046
+    second: Seaweed
+  - first:
+      4: 400048
+    second: //RootNode
+  - first:
+      4: 400050
+    second: transform154
+  - first:
+      4: 400052
+    second: transform155
+  - first:
+      4: 400054
+    second: transform156
+  - first:
+      4: 400056
+    second: transform157
+  - first:
+      4: 400058
+    second: transform158
+  - first:
+      43: 4300000
+    second: Seaweed
+  - first:
+      74: 7400000
+    second: Take 001
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Seaweed
+  externalObjects: {}
   materials:
-    importMaterials: 1
+    materialImportMode: 1
     materialName: 0
     materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
-    resampleRotations: 1
+    resampleCurves: 1
     optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
     motionNodeName: 
     animationImportErrors: 
     animationImportWarnings: 
     animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
     animationCompression: 1
     animationRotationError: 0.5
     animationPositionError: 0.5
     animationScaleError: 0.5
     animationWrapMode: 0
     extraExposedTransformPaths: []
+    extraUserProperties: []
     clipAnimations: []
     isReadable: 1
   meshes:
@@ -96,25 +229,57 @@ ModelImporter:
     globalScale: 1
     meshCompression: 0
     addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 0
+    importVisibility: 0
     importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
     swapUVChannels: 0
     generateSecondaryUV: 0
     useFileUnits: 1
-    optimizeMeshForGPU: 1
     keepQuads: 0
     weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
     secondaryUVAngleDistortion: 8
     secondaryUVAreaDistortion: 15.000001
     secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
     useFileScale: 1
+    strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
     normalImportMode: 0
     tangentImportMode: 3
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 1
+  referencedClips: []
   importAnimation: 1
-  copyAvatar: 0
   humanDescription:
+    serializedVersion: 3
     human: []
     skeleton: []
     armTwist: 0.5
@@ -124,12 +289,21 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
+    globalScale: 1
     rootMotionBoneName: 
     hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
   lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
   additionalBone: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+  script: {fileID: 21018, guid: 0000000000000000e000000000000000, type: 0}

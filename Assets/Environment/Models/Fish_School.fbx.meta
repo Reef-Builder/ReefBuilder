@@ -1,260 +1,725 @@
 fileFormatVersion: 2
 guid: 8bf29027d9cf1784fbe48530154d2cc1
-timeCreated: 1463301466
-licenseType: Free
 ModelImporter:
-  serializedVersion: 19
-  fileIDToRecycleName:
-    100000: Fish_1
-    100002: Fish_10
-    100004: Fish_12
-    100006: Fish_13
-    100008: Fish_14
-    100010: Fish_15
-    100012: Fish_2
-    100014: Fish_3
-    100016: Fish_4
-    100018: Fish_5
-    100020: Fish_6
-    100022: Fish_7
-    100024: Fish_8
-    100026: Fish_9
-    100028: //RootNode
-    100030: imagePlane1
-    100032: pasted__Fish_1
-    100034: pasted__joint1
-    100036: pasted__joint2
-    100038: pasted__joint3
-    100040: pasted__pasted__Fish_1
-    100042: pasted__pasted__Fish_1 1
-    100044: pasted__pasted__Fish_1 10
-    100046: pasted__pasted__Fish_1 11
-    100048: pasted__pasted__Fish_1 2
-    100050: pasted__pasted__Fish_1 3
-    100052: pasted__pasted__Fish_1 4
-    100054: pasted__pasted__Fish_1 5
-    100056: pasted__pasted__Fish_1 6
-    100058: pasted__pasted__Fish_1 7
-    100060: pasted__pasted__Fish_1 8
-    100062: pasted__pasted__Fish_1 9
-    100064: pasted__pasted__joint1
-    100066: pasted__pasted__joint1 1
-    100068: pasted__pasted__joint1 10
-    100070: pasted__pasted__joint1 11
-    100072: pasted__pasted__joint1 2
-    100074: pasted__pasted__joint1 3
-    100076: pasted__pasted__joint1 4
-    100078: pasted__pasted__joint1 5
-    100080: pasted__pasted__joint1 6
-    100082: pasted__pasted__joint1 7
-    100084: pasted__pasted__joint1 8
-    100086: pasted__pasted__joint1 9
-    100088: pasted__pasted__joint2
-    100090: pasted__pasted__joint2 1
-    100092: pasted__pasted__joint2 10
-    100094: pasted__pasted__joint2 11
-    100096: pasted__pasted__joint2 2
-    100098: pasted__pasted__joint2 3
-    100100: pasted__pasted__joint2 4
-    100102: pasted__pasted__joint2 5
-    100104: pasted__pasted__joint2 6
-    100106: pasted__pasted__joint2 7
-    100108: pasted__pasted__joint2 8
-    100110: pasted__pasted__joint2 9
-    100112: pasted__pasted__joint3
-    100114: pasted__pasted__joint3 1
-    100116: pasted__pasted__joint3 10
-    100118: pasted__pasted__joint3 11
-    100120: pasted__pasted__joint3 2
-    100122: pasted__pasted__joint3 3
-    100124: pasted__pasted__joint3 4
-    100126: pasted__pasted__joint3 5
-    100128: pasted__pasted__joint3 6
-    100130: pasted__pasted__joint3 7
-    100132: pasted__pasted__joint3 8
-    100134: pasted__pasted__joint3 9
-    100136: pasted__pasted__pasted__Fish_1
-    100138: pasted__pasted__pasted__joint1
-    100140: pasted__pasted__pasted__joint2
-    100142: pasted__pasted__pasted__joint3
-    100144: pasted__pasted__pasted__transform1
-    100146: pasted__pasted__transform1
-    100148: pasted__pasted__transform1 1
-    100150: pasted__pasted__transform1 10
-    100152: pasted__pasted__transform1 11
-    100154: pasted__pasted__transform1 2
-    100156: pasted__pasted__transform1 3
-    100158: pasted__pasted__transform1 4
-    100160: pasted__pasted__transform1 5
-    100162: pasted__pasted__transform1 6
-    100164: pasted__pasted__transform1 7
-    100166: pasted__pasted__transform1 8
-    100168: pasted__pasted__transform1 9
-    100170: pasted__transform1
-    100172: Skeleton_1
-    100174: Skeleton_10
-    100176: Skeleton_12
-    100178: Skeleton_13
-    100180: Skeleton_14
-    100182: Skeleton_15
-    100184: Skeleton_2
-    100186: Skeleton_3
-    100188: Skeleton_4
-    100190: Skeleton_5
-    100192: Skeleton_6
-    100194: Skeleton_7
-    100196: Skeleton_8
-    100198: Skeleton_9
-    400000: Fish_1
-    400002: Fish_10
-    400004: Fish_12
-    400006: Fish_13
-    400008: Fish_14
-    400010: Fish_15
-    400012: Fish_2
-    400014: Fish_3
-    400016: Fish_4
-    400018: Fish_5
-    400020: Fish_6
-    400022: Fish_7
-    400024: Fish_8
-    400026: Fish_9
-    400028: //RootNode
-    400030: imagePlane1
-    400032: pasted__Fish_1
-    400034: pasted__joint1
-    400036: pasted__joint2
-    400038: pasted__joint3
-    400040: pasted__pasted__Fish_1
-    400042: pasted__pasted__Fish_1 1
-    400044: pasted__pasted__Fish_1 10
-    400046: pasted__pasted__Fish_1 11
-    400048: pasted__pasted__Fish_1 2
-    400050: pasted__pasted__Fish_1 3
-    400052: pasted__pasted__Fish_1 4
-    400054: pasted__pasted__Fish_1 5
-    400056: pasted__pasted__Fish_1 6
-    400058: pasted__pasted__Fish_1 7
-    400060: pasted__pasted__Fish_1 8
-    400062: pasted__pasted__Fish_1 9
-    400064: pasted__pasted__joint1
-    400066: pasted__pasted__joint1 1
-    400068: pasted__pasted__joint1 10
-    400070: pasted__pasted__joint1 11
-    400072: pasted__pasted__joint1 2
-    400074: pasted__pasted__joint1 3
-    400076: pasted__pasted__joint1 4
-    400078: pasted__pasted__joint1 5
-    400080: pasted__pasted__joint1 6
-    400082: pasted__pasted__joint1 7
-    400084: pasted__pasted__joint1 8
-    400086: pasted__pasted__joint1 9
-    400088: pasted__pasted__joint2
-    400090: pasted__pasted__joint2 1
-    400092: pasted__pasted__joint2 10
-    400094: pasted__pasted__joint2 11
-    400096: pasted__pasted__joint2 2
-    400098: pasted__pasted__joint2 3
-    400100: pasted__pasted__joint2 4
-    400102: pasted__pasted__joint2 5
-    400104: pasted__pasted__joint2 6
-    400106: pasted__pasted__joint2 7
-    400108: pasted__pasted__joint2 8
-    400110: pasted__pasted__joint2 9
-    400112: pasted__pasted__joint3
-    400114: pasted__pasted__joint3 1
-    400116: pasted__pasted__joint3 10
-    400118: pasted__pasted__joint3 11
-    400120: pasted__pasted__joint3 2
-    400122: pasted__pasted__joint3 3
-    400124: pasted__pasted__joint3 4
-    400126: pasted__pasted__joint3 5
-    400128: pasted__pasted__joint3 6
-    400130: pasted__pasted__joint3 7
-    400132: pasted__pasted__joint3 8
-    400134: pasted__pasted__joint3 9
-    400136: pasted__pasted__pasted__Fish_1
-    400138: pasted__pasted__pasted__joint1
-    400140: pasted__pasted__pasted__joint2
-    400142: pasted__pasted__pasted__joint3
-    400144: pasted__pasted__pasted__transform1
-    400146: pasted__pasted__transform1
-    400148: pasted__pasted__transform1 1
-    400150: pasted__pasted__transform1 10
-    400152: pasted__pasted__transform1 11
-    400154: pasted__pasted__transform1 2
-    400156: pasted__pasted__transform1 3
-    400158: pasted__pasted__transform1 4
-    400160: pasted__pasted__transform1 5
-    400162: pasted__pasted__transform1 6
-    400164: pasted__pasted__transform1 7
-    400166: pasted__pasted__transform1 8
-    400168: pasted__pasted__transform1 9
-    400170: pasted__transform1
-    400172: Skeleton_1
-    400174: Skeleton_10
-    400176: Skeleton_12
-    400178: Skeleton_13
-    400180: Skeleton_14
-    400182: Skeleton_15
-    400184: Skeleton_2
-    400186: Skeleton_3
-    400188: Skeleton_4
-    400190: Skeleton_5
-    400192: Skeleton_6
-    400194: Skeleton_7
-    400196: Skeleton_8
-    400198: Skeleton_9
-    4300000: Fish_1
-    4300002: Fish_2
-    4300004: Fish_3
-    4300006: Fish_4
-    4300008: Fish_5
-    4300010: Fish_6
-    4300012: Fish_7
-    4300014: Fish_8
-    4300016: Fish_9
-    4300018: Fish_10
-    4300020: Fish_12
-    4300022: Fish_13
-    4300024: Fish_14
-    4300026: Fish_15
-    7400000: Take 001
-    9500000: //RootNode
-    13700000: Fish_1
-    13700002: Fish_10
-    13700004: Fish_12
-    13700006: Fish_13
-    13700008: Fish_14
-    13700010: Fish_15
-    13700012: Fish_2
-    13700014: Fish_3
-    13700016: Fish_4
-    13700018: Fish_5
-    13700020: Fish_6
-    13700022: Fish_7
-    13700024: Fish_8
-    13700026: Fish_9
+  serializedVersion: 24600
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Fish_1
+  - first:
+      1: 100002
+    second: Fish_10
+  - first:
+      1: 100004
+    second: Fish_12
+  - first:
+      1: 100006
+    second: Fish_13
+  - first:
+      1: 100008
+    second: Fish_14
+  - first:
+      1: 100010
+    second: Fish_15
+  - first:
+      1: 100012
+    second: Fish_2
+  - first:
+      1: 100014
+    second: Fish_3
+  - first:
+      1: 100016
+    second: Fish_4
+  - first:
+      1: 100018
+    second: Fish_5
+  - first:
+      1: 100020
+    second: Fish_6
+  - first:
+      1: 100022
+    second: Fish_7
+  - first:
+      1: 100024
+    second: Fish_8
+  - first:
+      1: 100026
+    second: Fish_9
+  - first:
+      1: 100028
+    second: //RootNode
+  - first:
+      1: 100030
+    second: imagePlane1
+  - first:
+      1: 100032
+    second: pasted__Fish_1
+  - first:
+      1: 100034
+    second: pasted__joint1
+  - first:
+      1: 100036
+    second: pasted__joint2
+  - first:
+      1: 100038
+    second: pasted__joint3
+  - first:
+      1: 100040
+    second: pasted__pasted__Fish_1
+  - first:
+      1: 100042
+    second: pasted__pasted__Fish_1 1
+  - first:
+      1: 100044
+    second: pasted__pasted__Fish_1 10
+  - first:
+      1: 100046
+    second: pasted__pasted__Fish_1 11
+  - first:
+      1: 100048
+    second: pasted__pasted__Fish_1 2
+  - first:
+      1: 100050
+    second: pasted__pasted__Fish_1 3
+  - first:
+      1: 100052
+    second: pasted__pasted__Fish_1 4
+  - first:
+      1: 100054
+    second: pasted__pasted__Fish_1 5
+  - first:
+      1: 100056
+    second: pasted__pasted__Fish_1 6
+  - first:
+      1: 100058
+    second: pasted__pasted__Fish_1 7
+  - first:
+      1: 100060
+    second: pasted__pasted__Fish_1 8
+  - first:
+      1: 100062
+    second: pasted__pasted__Fish_1 9
+  - first:
+      1: 100064
+    second: pasted__pasted__joint1
+  - first:
+      1: 100066
+    second: pasted__pasted__joint1 1
+  - first:
+      1: 100068
+    second: pasted__pasted__joint1 10
+  - first:
+      1: 100070
+    second: pasted__pasted__joint1 11
+  - first:
+      1: 100072
+    second: pasted__pasted__joint1 2
+  - first:
+      1: 100074
+    second: pasted__pasted__joint1 3
+  - first:
+      1: 100076
+    second: pasted__pasted__joint1 4
+  - first:
+      1: 100078
+    second: pasted__pasted__joint1 5
+  - first:
+      1: 100080
+    second: pasted__pasted__joint1 6
+  - first:
+      1: 100082
+    second: pasted__pasted__joint1 7
+  - first:
+      1: 100084
+    second: pasted__pasted__joint1 8
+  - first:
+      1: 100086
+    second: pasted__pasted__joint1 9
+  - first:
+      1: 100088
+    second: pasted__pasted__joint2
+  - first:
+      1: 100090
+    second: pasted__pasted__joint2 1
+  - first:
+      1: 100092
+    second: pasted__pasted__joint2 10
+  - first:
+      1: 100094
+    second: pasted__pasted__joint2 11
+  - first:
+      1: 100096
+    second: pasted__pasted__joint2 2
+  - first:
+      1: 100098
+    second: pasted__pasted__joint2 3
+  - first:
+      1: 100100
+    second: pasted__pasted__joint2 4
+  - first:
+      1: 100102
+    second: pasted__pasted__joint2 5
+  - first:
+      1: 100104
+    second: pasted__pasted__joint2 6
+  - first:
+      1: 100106
+    second: pasted__pasted__joint2 7
+  - first:
+      1: 100108
+    second: pasted__pasted__joint2 8
+  - first:
+      1: 100110
+    second: pasted__pasted__joint2 9
+  - first:
+      1: 100112
+    second: pasted__pasted__joint3
+  - first:
+      1: 100114
+    second: pasted__pasted__joint3 1
+  - first:
+      1: 100116
+    second: pasted__pasted__joint3 10
+  - first:
+      1: 100118
+    second: pasted__pasted__joint3 11
+  - first:
+      1: 100120
+    second: pasted__pasted__joint3 2
+  - first:
+      1: 100122
+    second: pasted__pasted__joint3 3
+  - first:
+      1: 100124
+    second: pasted__pasted__joint3 4
+  - first:
+      1: 100126
+    second: pasted__pasted__joint3 5
+  - first:
+      1: 100128
+    second: pasted__pasted__joint3 6
+  - first:
+      1: 100130
+    second: pasted__pasted__joint3 7
+  - first:
+      1: 100132
+    second: pasted__pasted__joint3 8
+  - first:
+      1: 100134
+    second: pasted__pasted__joint3 9
+  - first:
+      1: 100136
+    second: pasted__pasted__pasted__Fish_1
+  - first:
+      1: 100138
+    second: pasted__pasted__pasted__joint1
+  - first:
+      1: 100140
+    second: pasted__pasted__pasted__joint2
+  - first:
+      1: 100142
+    second: pasted__pasted__pasted__joint3
+  - first:
+      1: 100144
+    second: pasted__pasted__pasted__transform1
+  - first:
+      1: 100146
+    second: pasted__pasted__transform1
+  - first:
+      1: 100148
+    second: pasted__pasted__transform1 1
+  - first:
+      1: 100150
+    second: pasted__pasted__transform1 10
+  - first:
+      1: 100152
+    second: pasted__pasted__transform1 11
+  - first:
+      1: 100154
+    second: pasted__pasted__transform1 2
+  - first:
+      1: 100156
+    second: pasted__pasted__transform1 3
+  - first:
+      1: 100158
+    second: pasted__pasted__transform1 4
+  - first:
+      1: 100160
+    second: pasted__pasted__transform1 5
+  - first:
+      1: 100162
+    second: pasted__pasted__transform1 6
+  - first:
+      1: 100164
+    second: pasted__pasted__transform1 7
+  - first:
+      1: 100166
+    second: pasted__pasted__transform1 8
+  - first:
+      1: 100168
+    second: pasted__pasted__transform1 9
+  - first:
+      1: 100170
+    second: pasted__transform1
+  - first:
+      1: 100172
+    second: Skeleton_1
+  - first:
+      1: 100174
+    second: Skeleton_10
+  - first:
+      1: 100176
+    second: Skeleton_12
+  - first:
+      1: 100178
+    second: Skeleton_13
+  - first:
+      1: 100180
+    second: Skeleton_14
+  - first:
+      1: 100182
+    second: Skeleton_15
+  - first:
+      1: 100184
+    second: Skeleton_2
+  - first:
+      1: 100186
+    second: Skeleton_3
+  - first:
+      1: 100188
+    second: Skeleton_4
+  - first:
+      1: 100190
+    second: Skeleton_5
+  - first:
+      1: 100192
+    second: Skeleton_6
+  - first:
+      1: 100194
+    second: Skeleton_7
+  - first:
+      1: 100196
+    second: Skeleton_8
+  - first:
+      1: 100198
+    second: Skeleton_9
+  - first:
+      4: 400000
+    second: Fish_1
+  - first:
+      4: 400002
+    second: Fish_10
+  - first:
+      4: 400004
+    second: Fish_12
+  - first:
+      4: 400006
+    second: Fish_13
+  - first:
+      4: 400008
+    second: Fish_14
+  - first:
+      4: 400010
+    second: Fish_15
+  - first:
+      4: 400012
+    second: Fish_2
+  - first:
+      4: 400014
+    second: Fish_3
+  - first:
+      4: 400016
+    second: Fish_4
+  - first:
+      4: 400018
+    second: Fish_5
+  - first:
+      4: 400020
+    second: Fish_6
+  - first:
+      4: 400022
+    second: Fish_7
+  - first:
+      4: 400024
+    second: Fish_8
+  - first:
+      4: 400026
+    second: Fish_9
+  - first:
+      4: 400028
+    second: //RootNode
+  - first:
+      4: 400030
+    second: imagePlane1
+  - first:
+      4: 400032
+    second: pasted__Fish_1
+  - first:
+      4: 400034
+    second: pasted__joint1
+  - first:
+      4: 400036
+    second: pasted__joint2
+  - first:
+      4: 400038
+    second: pasted__joint3
+  - first:
+      4: 400040
+    second: pasted__pasted__Fish_1
+  - first:
+      4: 400042
+    second: pasted__pasted__Fish_1 1
+  - first:
+      4: 400044
+    second: pasted__pasted__Fish_1 10
+  - first:
+      4: 400046
+    second: pasted__pasted__Fish_1 11
+  - first:
+      4: 400048
+    second: pasted__pasted__Fish_1 2
+  - first:
+      4: 400050
+    second: pasted__pasted__Fish_1 3
+  - first:
+      4: 400052
+    second: pasted__pasted__Fish_1 4
+  - first:
+      4: 400054
+    second: pasted__pasted__Fish_1 5
+  - first:
+      4: 400056
+    second: pasted__pasted__Fish_1 6
+  - first:
+      4: 400058
+    second: pasted__pasted__Fish_1 7
+  - first:
+      4: 400060
+    second: pasted__pasted__Fish_1 8
+  - first:
+      4: 400062
+    second: pasted__pasted__Fish_1 9
+  - first:
+      4: 400064
+    second: pasted__pasted__joint1
+  - first:
+      4: 400066
+    second: pasted__pasted__joint1 1
+  - first:
+      4: 400068
+    second: pasted__pasted__joint1 10
+  - first:
+      4: 400070
+    second: pasted__pasted__joint1 11
+  - first:
+      4: 400072
+    second: pasted__pasted__joint1 2
+  - first:
+      4: 400074
+    second: pasted__pasted__joint1 3
+  - first:
+      4: 400076
+    second: pasted__pasted__joint1 4
+  - first:
+      4: 400078
+    second: pasted__pasted__joint1 5
+  - first:
+      4: 400080
+    second: pasted__pasted__joint1 6
+  - first:
+      4: 400082
+    second: pasted__pasted__joint1 7
+  - first:
+      4: 400084
+    second: pasted__pasted__joint1 8
+  - first:
+      4: 400086
+    second: pasted__pasted__joint1 9
+  - first:
+      4: 400088
+    second: pasted__pasted__joint2
+  - first:
+      4: 400090
+    second: pasted__pasted__joint2 1
+  - first:
+      4: 400092
+    second: pasted__pasted__joint2 10
+  - first:
+      4: 400094
+    second: pasted__pasted__joint2 11
+  - first:
+      4: 400096
+    second: pasted__pasted__joint2 2
+  - first:
+      4: 400098
+    second: pasted__pasted__joint2 3
+  - first:
+      4: 400100
+    second: pasted__pasted__joint2 4
+  - first:
+      4: 400102
+    second: pasted__pasted__joint2 5
+  - first:
+      4: 400104
+    second: pasted__pasted__joint2 6
+  - first:
+      4: 400106
+    second: pasted__pasted__joint2 7
+  - first:
+      4: 400108
+    second: pasted__pasted__joint2 8
+  - first:
+      4: 400110
+    second: pasted__pasted__joint2 9
+  - first:
+      4: 400112
+    second: pasted__pasted__joint3
+  - first:
+      4: 400114
+    second: pasted__pasted__joint3 1
+  - first:
+      4: 400116
+    second: pasted__pasted__joint3 10
+  - first:
+      4: 400118
+    second: pasted__pasted__joint3 11
+  - first:
+      4: 400120
+    second: pasted__pasted__joint3 2
+  - first:
+      4: 400122
+    second: pasted__pasted__joint3 3
+  - first:
+      4: 400124
+    second: pasted__pasted__joint3 4
+  - first:
+      4: 400126
+    second: pasted__pasted__joint3 5
+  - first:
+      4: 400128
+    second: pasted__pasted__joint3 6
+  - first:
+      4: 400130
+    second: pasted__pasted__joint3 7
+  - first:
+      4: 400132
+    second: pasted__pasted__joint3 8
+  - first:
+      4: 400134
+    second: pasted__pasted__joint3 9
+  - first:
+      4: 400136
+    second: pasted__pasted__pasted__Fish_1
+  - first:
+      4: 400138
+    second: pasted__pasted__pasted__joint1
+  - first:
+      4: 400140
+    second: pasted__pasted__pasted__joint2
+  - first:
+      4: 400142
+    second: pasted__pasted__pasted__joint3
+  - first:
+      4: 400144
+    second: pasted__pasted__pasted__transform1
+  - first:
+      4: 400146
+    second: pasted__pasted__transform1
+  - first:
+      4: 400148
+    second: pasted__pasted__transform1 1
+  - first:
+      4: 400150
+    second: pasted__pasted__transform1 10
+  - first:
+      4: 400152
+    second: pasted__pasted__transform1 11
+  - first:
+      4: 400154
+    second: pasted__pasted__transform1 2
+  - first:
+      4: 400156
+    second: pasted__pasted__transform1 3
+  - first:
+      4: 400158
+    second: pasted__pasted__transform1 4
+  - first:
+      4: 400160
+    second: pasted__pasted__transform1 5
+  - first:
+      4: 400162
+    second: pasted__pasted__transform1 6
+  - first:
+      4: 400164
+    second: pasted__pasted__transform1 7
+  - first:
+      4: 400166
+    second: pasted__pasted__transform1 8
+  - first:
+      4: 400168
+    second: pasted__pasted__transform1 9
+  - first:
+      4: 400170
+    second: pasted__transform1
+  - first:
+      4: 400172
+    second: Skeleton_1
+  - first:
+      4: 400174
+    second: Skeleton_10
+  - first:
+      4: 400176
+    second: Skeleton_12
+  - first:
+      4: 400178
+    second: Skeleton_13
+  - first:
+      4: 400180
+    second: Skeleton_14
+  - first:
+      4: 400182
+    second: Skeleton_15
+  - first:
+      4: 400184
+    second: Skeleton_2
+  - first:
+      4: 400186
+    second: Skeleton_3
+  - first:
+      4: 400188
+    second: Skeleton_4
+  - first:
+      4: 400190
+    second: Skeleton_5
+  - first:
+      4: 400192
+    second: Skeleton_6
+  - first:
+      4: 400194
+    second: Skeleton_7
+  - first:
+      4: 400196
+    second: Skeleton_8
+  - first:
+      4: 400198
+    second: Skeleton_9
+  - first:
+      43: 4300000
+    second: Fish_1
+  - first:
+      43: 4300002
+    second: Fish_2
+  - first:
+      43: 4300004
+    second: Fish_3
+  - first:
+      43: 4300006
+    second: Fish_4
+  - first:
+      43: 4300008
+    second: Fish_5
+  - first:
+      43: 4300010
+    second: Fish_6
+  - first:
+      43: 4300012
+    second: Fish_7
+  - first:
+      43: 4300014
+    second: Fish_8
+  - first:
+      43: 4300016
+    second: Fish_9
+  - first:
+      43: 4300018
+    second: Fish_10
+  - first:
+      43: 4300020
+    second: Fish_12
+  - first:
+      43: 4300022
+    second: Fish_13
+  - first:
+      43: 4300024
+    second: Fish_14
+  - first:
+      43: 4300026
+    second: Fish_15
+  - first:
+      74: 7400000
+    second: Take 001
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Fish_1
+  - first:
+      137: 13700002
+    second: Fish_10
+  - first:
+      137: 13700004
+    second: Fish_12
+  - first:
+      137: 13700006
+    second: Fish_13
+  - first:
+      137: 13700008
+    second: Fish_14
+  - first:
+      137: 13700010
+    second: Fish_15
+  - first:
+      137: 13700012
+    second: Fish_2
+  - first:
+      137: 13700014
+    second: Fish_3
+  - first:
+      137: 13700016
+    second: Fish_4
+  - first:
+      137: 13700018
+    second: Fish_5
+  - first:
+      137: 13700020
+    second: Fish_6
+  - first:
+      137: 13700022
+    second: Fish_7
+  - first:
+      137: 13700024
+    second: Fish_8
+  - first:
+      137: 13700026
+    second: Fish_9
+  externalObjects: {}
   materials:
-    importMaterials: 1
+    materialImportMode: 1
     materialName: 0
     materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
-    resampleRotations: 1
+    resampleCurves: 1
     optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
     motionNodeName: 
     animationImportErrors: 
     animationImportWarnings: 
     animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
     animationCompression: 1
     animationRotationError: 0.5
     animationPositionError: 0.5
     animationScaleError: 0.5
     animationWrapMode: 0
     extraExposedTransformPaths: []
+    extraUserProperties: []
     clipAnimations: []
     isReadable: 1
   meshes:
@@ -262,25 +727,57 @@ ModelImporter:
     globalScale: 1
     meshCompression: 0
     addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 0
+    importVisibility: 0
     importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
     swapUVChannels: 0
     generateSecondaryUV: 0
     useFileUnits: 1
-    optimizeMeshForGPU: 1
     keepQuads: 0
     weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
     secondaryUVAngleDistortion: 8
     secondaryUVAreaDistortion: 15.000001
     secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
     useFileScale: 1
+    strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
     normalImportMode: 0
     tangentImportMode: 3
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 1
+  referencedClips: []
   importAnimation: 1
-  copyAvatar: 0
   humanDescription:
+    serializedVersion: 3
     human: []
     skeleton: []
     armTwist: 0.5
@@ -290,12 +787,21 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
+    globalScale: 1
     rootMotionBoneName: 
     hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
   lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
   additionalBone: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+  script: {fileID: 21018, guid: 0000000000000000e000000000000000, type: 0}
