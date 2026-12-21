@@ -25,12 +25,17 @@ public static class SaveLoad
     {
         if (File.Exists(Application.persistentDataPath + $"/savedGame{game}.gd"))
         {
-            BinaryFormatter bf = new BinaryFormatter();
-            FileStream file = File.Open(Application.persistentDataPath + $"/savedGame{game}.gd", FileMode.Open);
-            var save = (GameData)bf.Deserialize(file);
-            GameScript.Instance.Deserialize(save);
-            file.Close();
+            using (var file = File.Open(Application.persistentDataPath + $"/savedGame{game}.gd", FileMode.Open))
+            {
+                GameScript.Instance.Deserialize(Deserialize(file));
+            }
         }
+    }
+
+    public static GameData Deserialize(Stream stream)
+    {
+        var bf = new BinaryFormatter();
+        return (GameData)bf.Deserialize(stream);
     }
 
     public static bool SaveExists(int game)
