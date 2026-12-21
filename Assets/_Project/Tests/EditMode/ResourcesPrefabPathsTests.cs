@@ -12,7 +12,7 @@ namespace ReefBuilder.Tests
         public void AllSavedPrefabNames_Resolve()
         {
             // Saves store prefab names relative to Resources/Prefabs/GameObjects;
-            // RockScript and CoralScript load them back with Resources.Load.
+            // Rock and Coral load them back with Resources.Load.
             var guids = AssetDatabase.FindAssets("t:Prefab", new[] { ResourcesRoot + "Prefabs/GameObjects" });
             Assert.That(guids.Length, Is.GreaterThanOrEqualTo(43));
             foreach (var guid in guids)
