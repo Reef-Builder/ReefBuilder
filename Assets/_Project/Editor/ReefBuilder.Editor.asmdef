@@ -1,6 +1,6 @@
 {
     "name": "ReefBuilder.Editor",
-    "rootNamespace": "ReefBuilder.Editor",
+    "rootNamespace": "ReefBuilder",
     "references": ["ReefBuilder"],
     "includePlatforms": ["Editor"],
     "autoReferenced": true
