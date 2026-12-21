@@ -44,6 +44,12 @@ namespace ReefBuilder
 			Disturb();
 		}
 
+		// Tapping or clicking the anemone's collider makes it close.
+		private void OnMouseDown()
+		{
+			Disturb();
+		}
+
 		private void Update()
 		{
 			if (target > 0f && Time.time >= holdUntil)
