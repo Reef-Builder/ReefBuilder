@@ -29,3 +29,7 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage
+
+# Unity 2020+ local folders
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
